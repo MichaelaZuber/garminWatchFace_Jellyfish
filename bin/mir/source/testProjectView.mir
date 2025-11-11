@@ -1,0 +1,1835 @@
+[ @file = "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Application,1,14,25]; ]
+import Toybox.Application;
+[ @file = "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [Graphics,2,14,22]; ]
+import Toybox.Graphics;
+[ @file = "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [Lang,3,14,18]; ]
+import Toybox.Lang;
+[ @file = "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc"; @line = 4; @symbol_importdef<0> = [Toybox,4,7,13]; @symbol_importdef<1> = [System,4,14,20]; ]
+import Toybox.System;
+[ @file = "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc"; @line = 5; @symbol_importdef<0> = [Toybox,5,7,13]; @symbol_importdef<1> = [WatchUi,5,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc"; @line = 6; @symbol_importdef<0> = [Toybox,6,7,13]; @symbol_importdef<1> = [Time,6,14,18]; @symbol_importdef<2> = [Gregorian,6,19,28]; ]
+import Toybox.Time.Gregorian;
+[ @file = "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc"; @line = 7; @symbol_importdef<0> = [Toybox,7,7,13]; @symbol_importdef<1> = [Weather,7,14,21]; ]
+import Toybox.Weather;
+[ @file = "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc"; @line = 8; @symbol_importdef<0> = [Toybox,8,7,13]; @symbol_importdef<1> = [Complications,8,14,27]; ]
+import Toybox.Complications;
+[ @file = "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc"; @line = 10; @symbol_classdef = [testProjectView,10,6,21]; @symbol_extends<0> = [WatchUi,10,30,37]; @symbol_extends<1> = [WatchFace,10,38,47]; ]
+class testProjectView extends WatchUi.WatchFace {
+    [ @file = "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc"; @line = 10; ]
+    <init> {
+    }
+    [ @file = "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc"; @line = 10; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc"; @line = 12; @position = 15; @symbol_vardef = [canBurnIn,12,15,24]; @symbol_type<0> = [Boolean,12,28,35]; ]
+    protected
+    var canBurnIn as Boolean = false;
+    [ @file = "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc"; @line = 14; @symbol_functiondef = [initialize,14,13,23]; ]
+    function initialize() as Void {
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_14_26_19_4_start:
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 15 8 ]
+        symbol [ WatchFace %tmp.2 15 8 17 ];
+        %tmp.2 = getv ? :WatchFace;
+        symbol [ initialize %tmp.3 15 18 28 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 17 8 ]
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_17_8_17_136_if_stmt:
+        symbol [ System %tmp.4 17 11 17 ];
+        %tmp.4 = getm $.Toybox.System;
+        symbol [ getDeviceSettings %tmp.5 17 18 35 ];
+        %tmp.5 = getv function %tmp.4 :getDeviceSettings;
+        %tmp.6 = invoke %tmp.4 %tmp.5();
+        %tmp.8 = const :requiresBurnInProtection;
+        symbol [ requiresBurnInProtection %tmp.8 17 43 67 const ];
+        %tmp.9 = canhazplz %tmp.6 %tmp.8;
+        bf %tmp.9 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_17_8_17_136_if_end;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_17_8_17_136_if_true:
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_17_69_17_136_start:
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 17 71 ]
+        symbol [ System %tmp.10 17 83 89 ];
+        %tmp.10 = getm $.Toybox.System;
+        symbol [ getDeviceSettings %tmp.11 17 90 107 ];
+        %tmp.11 = getv function %tmp.10 :getDeviceSettings;
+        %tmp.12 = invoke %tmp.10 %tmp.11();
+        symbol [ requiresBurnInProtection %tmp.13 17 110 134 ];
+        %tmp.13 = getv %tmp.12 :requiresBurnInProtection;
+        symbol [ canBurnIn ? 17 71 80 ];
+        putv self :canBurnIn %tmp.13;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_17_69_17_136_stop:
+        goto @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_17_8_17_136_if_end;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_17_8_17_136_if_end:
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_14_26_19_4_stop:
+    }
+    [ @file = "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc"; @line = 22; @symbol_functiondef = [onLayout,22,13,21]; @symbol_param<0> = [dc,22,22,24]; @symbol_param<0>_type<0> = [Dc,22,28,30]; ]
+    function onLayout(dc as Dc) as Void {
+    }
+    [ @file = "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc"; @line = 29; @symbol_functiondef = [onShow,29,13,19]; ]
+    function onShow() as Void {
+    }
+    [ @file = "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc"; @line = 33; @symbol_functiondef = [onUpdate,33,13,21]; @symbol_param<0> = [dc,33,22,24]; @symbol_param<0>_type<0> = [Dc,33,28,30]; ]
+    function onUpdate(dc as Dc) as Void {
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start:
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 46 8 ]
+        %tmp.1 = lgetv %dc;
+        symbol [ dc %tmp.1 46 8 10 ];
+        symbol [ setColor %tmp.2 46 11 19 ];
+        %tmp.2 = getv function %tmp.1 :setColor;
+        symbol [ Graphics %tmp.3 46 20 28 ];
+        %tmp.3 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.4 46 29 40 ];
+        %tmp.4 = getv %tmp.3 :COLOR_WHITE;
+        symbol [ Graphics %tmp.5 46 41 49 ];
+        %tmp.5 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.6 46 50 61 ];
+        %tmp.6 = getv %tmp.5 :COLOR_BLACK;
+        invoke %tmp.1 %tmp.2(%tmp.4, %tmp.6);
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 47 8 ]
+        %tmp.7 = lgetv %dc;
+        symbol [ dc %tmp.7 47 8 10 ];
+        symbol [ clear %tmp.8 47 11 16 ];
+        %tmp.8 = getv function %tmp.7 :clear;
+        invoke %tmp.7 %tmp.8();
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 50 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %backImage.1 = local;
+        symbol [ backImage %backImage.1 50 12 21 ];
+        symbol [ WatchUi %tmp.9 50 24 31 ];
+        %tmp.9 = getm $.Toybox.WatchUi;
+        symbol [ loadResource %tmp.10 50 32 44 ];
+        %tmp.10 = getv function %tmp.9 :loadResource;
+        symbol [ Rez %tmp.12 50 45 48 ];
+        %tmp.12 = getv ? :Rez;
+        symbol [ Drawables %tmp.13 50 49 58 ];
+        %tmp.13 = getv %tmp.12 :Drawables;
+        symbol [ BackgroundIcon %tmp.14 50 59 73 ];
+        %tmp.14 = getv %tmp.13 :BackgroundIcon;
+        %tmp.15 = invoke %tmp.9 %tmp.10(%tmp.14);
+        lputv %backImage.1 %tmp.15;
+        symbol [ backImage %backImage.1 50 12 21 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 51 8 ]
+        %tmp.16 = lgetv %dc;
+        symbol [ dc %tmp.16 51 8 10 ];
+        symbol [ drawBitmap %tmp.17 51 11 21 ];
+        %tmp.17 = getv function %tmp.16 :drawBitmap;
+        %tmp.18 = 0;
+        %tmp.19 = 0;
+        %tmp.20 = lgetv %backImage.1;
+        symbol [ backImage %tmp.20 51 28 37 ];
+        invoke %tmp.16 %tmp.17(%tmp.18, %tmp.19, %tmp.20);
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 54 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %timeFormat.2 = local;
+        symbol [ timeFormat %timeFormat.2 54 12 22 ];
+        %tmp.21 = "$1$:$2$";
+        lputv %timeFormat.2 %tmp.21;
+        symbol [ timeFormat %timeFormat.2 54 12 22 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 55 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %clockTime.3 = local;
+        symbol [ clockTime %clockTime.3 55 12 21 ];
+        symbol [ System %tmp.22 55 24 30 ];
+        %tmp.22 = getm $.Toybox.System;
+        symbol [ getClockTime %tmp.23 55 31 43 ];
+        %tmp.23 = getv function %tmp.22 :getClockTime;
+        %tmp.24 = invoke %tmp.22 %tmp.23();
+        lputv %clockTime.3 %tmp.24;
+        symbol [ clockTime %clockTime.3 55 12 21 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 57 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %today.4 = local;
+        symbol [ today %today.4 57 12 17 ];
+        symbol [ Gregorian %tmp.25 57 20 29 ];
+        %tmp.25 = getm $.Toybox.Time.Gregorian;
+        symbol [ info %tmp.26 57 30 34 ];
+        %tmp.26 = getv function %tmp.25 :info;
+        symbol [ Time %tmp.28 57 35 39 ];
+        %tmp.28 = getv ? :Time;
+        symbol [ now %tmp.29 57 40 43 ];
+        %tmp.29 = getv function %tmp.28 :now;
+        %tmp.30 = invoke %tmp.28 %tmp.29();
+        symbol [ Time %tmp.32 57 47 51 ];
+        %tmp.32 = getv ? :Time;
+        symbol [ FORMAT_SHORT %tmp.33 57 52 64 ];
+        %tmp.33 = getv %tmp.32 :FORMAT_SHORT;
+        %tmp.34 = invoke %tmp.25 %tmp.26(%tmp.30, %tmp.33);
+        lputv %today.4 %tmp.34;
+        symbol [ today %today.4 57 12 17 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 58 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %hours.5 = local;
+        symbol [ hours %hours.5 58 12 17 ];
+        %tmp.35 = lgetv %clockTime.3;
+        symbol [ clockTime %tmp.35 58 20 29 ];
+        symbol [ hour %tmp.36 58 30 34 ];
+        %tmp.36 = getv %tmp.35 :hour;
+        lputv %hours.5 %tmp.36;
+        symbol [ hours %hours.5 58 12 17 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 60 8 ]
+        symbol [ System %tmp.37 60 8 14 ];
+        %tmp.37 = getm $.Toybox.System;
+        symbol [ println %tmp.38 60 15 22 ];
+        %tmp.38 = getv function %tmp.37 :println;
+        %tmp.39 = lgetv %hours.5;
+        symbol [ hours %tmp.39 60 23 28 ];
+        invoke %tmp.37 %tmp.38(%tmp.39);
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 62 8 ]
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_62_8_66_8_if_stmt:
+        symbol [ System %tmp.40 62 13 19 ];
+        %tmp.40 = getm $.Toybox.System;
+        symbol [ getDeviceSettings %tmp.41 62 20 37 ];
+        %tmp.41 = getv function %tmp.40 :getDeviceSettings;
+        %tmp.42 = invoke %tmp.40 %tmp.41();
+        symbol [ is24Hour %tmp.43 62 40 48 ];
+        %tmp.43 = getv %tmp.42 :is24Hour;
+        %tmp.44 = not %tmp.43;
+        bf %tmp.44 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_62_8_66_8_if_end;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_62_8_66_8_if_true:
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_62_50_66_8_start:
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 63 12 ]
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_63_12_65_12_if_stmt:
+        %tmp.45 = lgetv %hours.5;
+        symbol [ hours %tmp.45 63 16 21 ];
+        %tmp.46 = 12;
+        %tmp.47 = gt %tmp.45 %tmp.46;
+        bf %tmp.47 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_63_12_65_12_if_end;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_63_12_65_12_if_true:
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_63_28_65_12_start:
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 64 16 ]
+        %tmp.48 = lgetv %hours.5;
+        symbol [ hours %tmp.48 64 24 29 ];
+        %tmp.49 = 12;
+        %tmp.50 = sub %tmp.48 %tmp.49;
+        lputv %hours.5 %tmp.50;
+        symbol [ hours %hours.5 64 16 21 ];
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_63_28_65_12_stop:
+        goto @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_63_12_65_12_if_end;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_63_12_65_12_if_end:
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_62_50_66_8_stop:
+        goto @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_62_8_66_8_if_end;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_62_8_66_8_if_end:
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 75 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %year.6 = local;
+        symbol [ year %year.6 75 12 16 ];
+        %tmp.51 = lgetv %today.4;
+        symbol [ today %tmp.51 75 19 24 ];
+        symbol [ year %tmp.52 75 25 29 ];
+        %tmp.52 = getv %tmp.51 :year;
+        lputv %year.6 %tmp.52;
+        symbol [ year %year.6 75 12 16 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 76 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %month.7 = local;
+        symbol [ month %month.7 76 12 17 ];
+        %tmp.53 = lgetv %today.4;
+        symbol [ today %tmp.53 76 20 25 ];
+        symbol [ month %tmp.54 76 26 31 ];
+        %tmp.54 = getv %tmp.53 :month;
+        lputv %month.7 %tmp.54;
+        symbol [ month %month.7 76 12 17 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 77 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %day.8 = local;
+        symbol [ day %day.8 77 12 15 ];
+        %tmp.55 = lgetv %today.4;
+        symbol [ today %tmp.55 77 18 23 ];
+        symbol [ day %tmp.56 77 24 27 ];
+        %tmp.56 = getv %tmp.55 :day;
+        lputv %day.8 %tmp.56;
+        symbol [ day %day.8 77 12 15 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 84 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %k1.9 = local;
+        symbol [ k1 %k1.9 84 12 14 ];
+        %tmp.57 = lgetv %month.7;
+        symbol [ month %tmp.57 84 18 23 ];
+        %tmp.58 = 14.0;
+        %tmp.59 = sub %tmp.57 %tmp.58;
+        %tmp.60 = 12.0;
+        %tmp.61 = div %tmp.59 %tmp.60;
+        lputv %k1.9 %tmp.61;
+        symbol [ k1 %k1.9 84 12 14 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 85 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %min.10 = local;
+        symbol [ min %min.10 85 12 15 ];
+        %tmp.62 = lgetv %clockTime.3;
+        symbol [ clockTime %tmp.62 85 18 27 ];
+        symbol [ min %tmp.63 85 28 31 ];
+        %tmp.63 = getv %tmp.62 :min;
+        lputv %min.10 %tmp.63;
+        symbol [ min %min.10 85 12 15 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 87 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %dayFraction.11 = local;
+        symbol [ dayFraction %dayFraction.11 87 12 23 ];
+        %tmp.64 = lgetv %hours.5;
+        symbol [ hours %tmp.64 87 27 32 ];
+        %tmp.65 = 24.0;
+        %tmp.66 = div %tmp.64 %tmp.65;
+        %tmp.67 = lgetv %min.10;
+        symbol [ min %tmp.67 87 42 45 ];
+        %tmp.68 = 1440.0;
+        %tmp.69 = div %tmp.67 %tmp.68;
+        %tmp.70 = add %tmp.66 %tmp.69;
+        lputv %dayFraction.11 %tmp.70;
+        symbol [ dayFraction %dayFraction.11 87 12 23 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 89 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %julianDate.12 = local;
+        symbol [ julianDate %julianDate.12 89 12 22 ];
+        %tmp.71 = 1461.00;
+        %tmp.72 = lgetv %year.6;
+        symbol [ year %tmp.72 89 36 40 ];
+        %tmp.73 = 4800.0;
+        %tmp.74 = add %tmp.72 %tmp.73;
+        %tmp.75 = lgetv %k1.9;
+        symbol [ k1 %tmp.75 89 48 50 ];
+        %tmp.76 = add %tmp.74 %tmp.75;
+        %tmp.77 = mul %tmp.71 %tmp.76;
+        %tmp.78 = 4.00;
+        %tmp.79 = div %tmp.77 %tmp.78;
+        %tmp.80 = 367.00;
+        %tmp.81 = lgetv %month.7;
+        symbol [ month %tmp.81 90 40 45 ];
+        %tmp.82 = 2;
+        %tmp.83 = sub %tmp.81 %tmp.82;
+        %tmp.84 = 12;
+        %tmp.85 = lgetv %k1.9;
+        symbol [ k1 %tmp.85 90 51 53 ];
+        %tmp.86 = mul %tmp.84 %tmp.85;
+        %tmp.87 = sub %tmp.83 %tmp.86;
+        %tmp.88 = mul %tmp.80 %tmp.87;
+        %tmp.89 = 12.00;
+        %tmp.90 = div %tmp.88 %tmp.89;
+        %tmp.91 = add %tmp.79 %tmp.90;
+        %tmp.92 = 3.00;
+        %tmp.93 = lgetv %year.6;
+        symbol [ year %tmp.93 91 39 43 ];
+        %tmp.94 = 4900.00;
+        %tmp.95 = add %tmp.93 %tmp.94;
+        %tmp.96 = lgetv %k1.9;
+        symbol [ k1 %tmp.96 91 52 54 ];
+        %tmp.97 = add %tmp.95 %tmp.96;
+        %tmp.98 = 100.00;
+        %tmp.99 = div %tmp.97 %tmp.98;
+        %tmp.100 = mul %tmp.92 %tmp.99;
+        %tmp.101 = 4.00;
+        %tmp.102 = div %tmp.100 %tmp.101;
+        %tmp.103 = sub %tmp.91 %tmp.102;
+        %tmp.104 = lgetv %day.8;
+        symbol [ day %tmp.104 92 30 33 ];
+        %tmp.105 = add %tmp.103 %tmp.104;
+        %tmp.106 = 32075.0;
+        %tmp.107 = sub %tmp.105 %tmp.106;
+        lputv %julianDate.12 %tmp.107;
+        symbol [ julianDate %julianDate.12 89 12 22 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 94 8 ]
+        %tmp.108 = lgetv %julianDate.12;
+        symbol [ julianDate %tmp.108 94 8 18 ];
+        %tmp.109 = lgetv %dayFraction.11;
+        symbol [ dayFraction %tmp.109 94 22 33 ];
+        %tmp.110 = add %tmp.108 %tmp.109;
+        lputv %julianDate.12 %tmp.110;
+        symbol [ julianDate %julianDate.12 94 8 18 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 96 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %moonCycle.13 = local;
+        symbol [ moonCycle %moonCycle.13 96 12 21 ];
+        %tmp.111 = 29.530588853;
+        lputv %moonCycle.13 %tmp.111;
+        symbol [ moonCycle %moonCycle.13 96 12 21 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 97 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %refNewMoon.14 = local;
+        symbol [ refNewMoon %refNewMoon.14 97 12 22 ];
+        %tmp.112 = 2451550.1;
+        lputv %refNewMoon.14 %tmp.112;
+        symbol [ refNewMoon %refNewMoon.14 97 12 22 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 99 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %daysSinceNewMoon.15 = local;
+        symbol [ daysSinceNewMoon %daysSinceNewMoon.15 99 12 28 ];
+        %tmp.113 = lgetv %julianDate.12;
+        symbol [ julianDate %tmp.113 99 31 41 ];
+        %tmp.114 = lgetv %refNewMoon.14;
+        symbol [ refNewMoon %tmp.114 99 44 54 ];
+        %tmp.115 = sub %tmp.113 %tmp.114;
+        lputv %daysSinceNewMoon.15 %tmp.115;
+        symbol [ daysSinceNewMoon %daysSinceNewMoon.15 99 12 28 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 100 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %moonAge.16 = local;
+        symbol [ moonAge %moonAge.16 100 12 19 ];
+        %tmp.116 = lgetv %daysSinceNewMoon.15;
+        symbol [ daysSinceNewMoon %tmp.116 100 22 38 ];
+        %tmp.117 = lgetv %moonCycle.13;
+        symbol [ moonCycle %tmp.117 100 39 48 ];
+        %tmp.118 = div %tmp.116 %tmp.117;
+        lputv %moonAge.16 %tmp.118;
+        symbol [ moonAge %moonAge.16 100 12 19 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 103 8 ]
+        %tmp.119 = lgetv %moonAge.16;
+        symbol [ moonAge %tmp.119 103 18 25 ];
+        symbol [ Math %tmp.121 103 28 32 ];
+        %tmp.121 = getv ? :Math;
+        symbol [ floor %tmp.122 103 33 38 ];
+        %tmp.122 = getv function %tmp.121 :floor;
+        %tmp.123 = lgetv %moonAge.16;
+        symbol [ moonAge %tmp.123 103 39 46 ];
+        %tmp.124 = invoke %tmp.121 %tmp.122(%tmp.123);
+        %tmp.125 = sub %tmp.119 %tmp.124;
+        lputv %moonAge.16 %tmp.125;
+        symbol [ moonAge %moonAge.16 103 8 15 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 106 8 ]
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_106_8_108_8_if_stmt:
+        %tmp.126 = lgetv %moonAge.16;
+        symbol [ moonAge %tmp.126 106 12 19 ];
+        %tmp.127 = 0;
+        %tmp.128 = lt %tmp.126 %tmp.127;
+        bf %tmp.128 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_106_8_108_8_if_end;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_106_8_108_8_if_true:
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_106_26_108_8_start:
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 107 12 ]
+        %tmp.129 = lgetv %moonAge.16;
+        symbol [ moonAge %tmp.129 107 12 19 ];
+        %tmp.130 = 1;
+        %tmp.131 = add %tmp.129 %tmp.130;
+        lputv %moonAge.16 %tmp.131;
+        symbol [ moonAge %moonAge.16 107 12 19 ];
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_106_26_108_8_stop:
+        goto @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_106_8_108_8_if_end;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_106_8_108_8_if_end:
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 110 8 ]
+        %tmp.132 = lgetv %moonAge.16;
+        symbol [ moonAge %tmp.132 110 18 25 ];
+        %tmp.133 = 29.530588853;
+        %tmp.134 = mul %tmp.132 %tmp.133;
+        lputv %moonAge.16 %tmp.134;
+        symbol [ moonAge %moonAge.16 110 8 15 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 112 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %timeString.17 = local;
+        symbol [ timeString %timeString.17 112 12 22 ];
+        symbol [ Lang %tmp.135 112 25 29 ];
+        %tmp.135 = getm $.Toybox.Lang;
+        symbol [ format %tmp.136 112 30 36 ];
+        %tmp.136 = getv function %tmp.135 :format;
+        %tmp.137 = lgetv %timeFormat.2;
+        symbol [ timeFormat %tmp.137 112 37 47 ];
+        %tmp.138 = newa 2;
+        %tmp.139 = lgetv %hours.5;
+        symbol [ hours %tmp.139 112 50 55 ];
+        %tmp.140 = dup %tmp.138;
+        %tmp.141 = aputv %tmp.140 0 %tmp.139;
+        %tmp.142 = lgetv %clockTime.3;
+        symbol [ clockTime %tmp.142 112 57 66 ];
+        symbol [ min %tmp.143 112 67 70 ];
+        %tmp.143 = getv %tmp.142 :min;
+        symbol [ format %tmp.144 112 71 77 ];
+        %tmp.144 = getv function %tmp.143 :format;
+        %tmp.145 = "%02d";
+        %tmp.146 = invoke %tmp.143 %tmp.144(%tmp.145);
+        %tmp.147 = dup %tmp.141;
+        %tmp.148 = aputv %tmp.147 1 %tmp.146;
+        %tmp.149 = invoke %tmp.135 %tmp.136(%tmp.137, %tmp.148);
+        lputv %timeString.17 %tmp.149;
+        symbol [ timeString %timeString.17 112 12 22 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 113 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %weekdayArray.18 = local;
+        symbol [ weekdayArray %weekdayArray.18 113 12 24 ];
+        %tmp.150 = newa 8 Array<String>;
+        symbol [ Array %tmp.150 113 89 94 ];
+        symbol [ String %tmp.150 113 95 101 ];
+        %tmp.151 = "Day";
+        %tmp.152 = dup %tmp.150;
+        %tmp.153 = aputv %tmp.152 0 %tmp.151;
+        %tmp.154 = "Sun";
+        %tmp.155 = dup %tmp.153;
+        %tmp.156 = aputv %tmp.155 1 %tmp.154;
+        %tmp.157 = "Mon";
+        %tmp.158 = dup %tmp.156;
+        %tmp.159 = aputv %tmp.158 2 %tmp.157;
+        %tmp.160 = "Tues";
+        %tmp.161 = dup %tmp.159;
+        %tmp.162 = aputv %tmp.161 3 %tmp.160;
+        %tmp.163 = "Wed";
+        %tmp.164 = dup %tmp.162;
+        %tmp.165 = aputv %tmp.164 4 %tmp.163;
+        %tmp.166 = "Thur";
+        %tmp.167 = dup %tmp.165;
+        %tmp.168 = aputv %tmp.167 5 %tmp.166;
+        %tmp.169 = "Fri";
+        %tmp.170 = dup %tmp.168;
+        %tmp.171 = aputv %tmp.170 6 %tmp.169;
+        %tmp.172 = "Sat";
+        %tmp.173 = dup %tmp.171;
+        %tmp.174 = aputv %tmp.173 7 %tmp.172;
+        lputv %weekdayArray.18 %tmp.174;
+        symbol [ weekdayArray %weekdayArray.18 113 12 24 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 114 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %monthArray.19 = local;
+        symbol [ monthArray %monthArray.19 114 12 22 ];
+        %tmp.175 = newa 13 Array<String>;
+        symbol [ Array %tmp.175 114 124 129 ];
+        symbol [ String %tmp.175 114 130 136 ];
+        %tmp.176 = "Month";
+        %tmp.177 = dup %tmp.175;
+        %tmp.178 = aputv %tmp.177 0 %tmp.176;
+        %tmp.179 = "Jan";
+        %tmp.180 = dup %tmp.178;
+        %tmp.181 = aputv %tmp.180 1 %tmp.179;
+        %tmp.182 = "Feb";
+        %tmp.183 = dup %tmp.181;
+        %tmp.184 = aputv %tmp.183 2 %tmp.182;
+        %tmp.185 = "Mar";
+        %tmp.186 = dup %tmp.184;
+        %tmp.187 = aputv %tmp.186 3 %tmp.185;
+        %tmp.188 = "Apr";
+        %tmp.189 = dup %tmp.187;
+        %tmp.190 = aputv %tmp.189 4 %tmp.188;
+        %tmp.191 = "May";
+        %tmp.192 = dup %tmp.190;
+        %tmp.193 = aputv %tmp.192 5 %tmp.191;
+        %tmp.194 = "June";
+        %tmp.195 = dup %tmp.193;
+        %tmp.196 = aputv %tmp.195 6 %tmp.194;
+        %tmp.197 = "July";
+        %tmp.198 = dup %tmp.196;
+        %tmp.199 = aputv %tmp.198 7 %tmp.197;
+        %tmp.200 = "Aug";
+        %tmp.201 = dup %tmp.199;
+        %tmp.202 = aputv %tmp.201 8 %tmp.200;
+        %tmp.203 = "Sep";
+        %tmp.204 = dup %tmp.202;
+        %tmp.205 = aputv %tmp.204 9 %tmp.203;
+        %tmp.206 = "Oct";
+        %tmp.207 = dup %tmp.205;
+        %tmp.208 = aputv %tmp.207 10 %tmp.206;
+        %tmp.209 = "Nov";
+        %tmp.210 = dup %tmp.208;
+        %tmp.211 = aputv %tmp.210 11 %tmp.209;
+        %tmp.212 = "Dec";
+        %tmp.213 = dup %tmp.211;
+        %tmp.214 = aputv %tmp.213 12 %tmp.212;
+        lputv %monthArray.19 %tmp.214;
+        symbol [ monthArray %monthArray.19 114 12 22 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 116 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %centerX.20 = local;
+        symbol [ centerX %centerX.20 116 12 19 ];
+        %tmp.215 = lgetv %dc;
+        symbol [ dc %tmp.215 116 23 25 ];
+        symbol [ getWidth %tmp.216 116 26 34 ];
+        %tmp.216 = getv function %tmp.215 :getWidth;
+        %tmp.217 = invoke %tmp.215 %tmp.216();
+        %tmp.218 = 2;
+        %tmp.219 = div %tmp.217 %tmp.218;
+        lputv %centerX.20 %tmp.219;
+        symbol [ centerX %centerX.20 116 12 19 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 117 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %centerY.21 = local;
+        symbol [ centerY %centerY.21 117 12 19 ];
+        %tmp.220 = lgetv %dc;
+        symbol [ dc %tmp.220 117 23 25 ];
+        symbol [ getHeight %tmp.221 117 26 35 ];
+        %tmp.221 = getv function %tmp.220 :getHeight;
+        %tmp.222 = invoke %tmp.220 %tmp.221();
+        %tmp.223 = 2;
+        %tmp.224 = div %tmp.222 %tmp.223;
+        lputv %centerY.21 %tmp.224;
+        symbol [ centerY %centerY.21 117 12 19 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 119 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %iconsFont.22 = local;
+        symbol [ iconsFont %iconsFont.22 119 12 21 ];
+        symbol [ WatchUi %tmp.225 119 24 31 ];
+        %tmp.225 = getm $.Toybox.WatchUi;
+        symbol [ loadResource %tmp.226 119 32 44 ];
+        %tmp.226 = getv function %tmp.225 :loadResource;
+        symbol [ Rez %tmp.228 119 45 48 ];
+        %tmp.228 = getv ? :Rez;
+        symbol [ Fonts %tmp.229 119 49 54 ];
+        %tmp.229 = getv %tmp.228 :Fonts;
+        symbol [ IconFont %tmp.230 119 55 63 ];
+        %tmp.230 = getv %tmp.229 :IconFont;
+        %tmp.231 = invoke %tmp.225 %tmp.226(%tmp.230);
+        lputv %iconsFont.22 %tmp.231;
+        symbol [ iconsFont %iconsFont.22 119 12 21 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 120 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %smallFont.23 = local;
+        symbol [ smallFont %smallFont.23 120 12 21 ];
+        symbol [ WatchUi %tmp.232 120 24 31 ];
+        %tmp.232 = getm $.Toybox.WatchUi;
+        symbol [ loadResource %tmp.233 120 32 44 ];
+        %tmp.233 = getv function %tmp.232 :loadResource;
+        symbol [ Rez %tmp.235 120 45 48 ];
+        %tmp.235 = getv ? :Rez;
+        symbol [ Fonts %tmp.236 120 49 54 ];
+        %tmp.236 = getv %tmp.235 :Fonts;
+        symbol [ SmallFont %tmp.237 120 55 64 ];
+        %tmp.237 = getv %tmp.236 :SmallFont;
+        %tmp.238 = invoke %tmp.232 %tmp.233(%tmp.237);
+        lputv %smallFont.23 %tmp.238;
+        symbol [ smallFont %smallFont.23 120 12 21 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 121 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %medFont.24 = local;
+        symbol [ medFont %medFont.24 121 12 19 ];
+        symbol [ WatchUi %tmp.239 121 22 29 ];
+        %tmp.239 = getm $.Toybox.WatchUi;
+        symbol [ loadResource %tmp.240 121 30 42 ];
+        %tmp.240 = getv function %tmp.239 :loadResource;
+        symbol [ Rez %tmp.242 121 43 46 ];
+        %tmp.242 = getv ? :Rez;
+        symbol [ Fonts %tmp.243 121 47 52 ];
+        %tmp.243 = getv %tmp.242 :Fonts;
+        symbol [ MedFont %tmp.244 121 53 60 ];
+        %tmp.244 = getv %tmp.243 :MedFont;
+        %tmp.245 = invoke %tmp.239 %tmp.240(%tmp.244);
+        lputv %medFont.24 %tmp.245;
+        symbol [ medFont %medFont.24 121 12 19 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 122 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %largeFont.25 = local;
+        symbol [ largeFont %largeFont.25 122 12 21 ];
+        symbol [ WatchUi %tmp.246 122 24 31 ];
+        %tmp.246 = getm $.Toybox.WatchUi;
+        symbol [ loadResource %tmp.247 122 32 44 ];
+        %tmp.247 = getv function %tmp.246 :loadResource;
+        symbol [ Rez %tmp.249 122 45 48 ];
+        %tmp.249 = getv ? :Rez;
+        symbol [ Fonts %tmp.250 122 49 54 ];
+        %tmp.250 = getv %tmp.249 :Fonts;
+        symbol [ LargeFont %tmp.251 122 55 64 ];
+        %tmp.251 = getv %tmp.250 :LargeFont;
+        %tmp.252 = invoke %tmp.246 %tmp.247(%tmp.251);
+        lputv %largeFont.25 %tmp.252;
+        symbol [ largeFont %largeFont.25 122 12 21 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 125 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %activityInfo.26 = local;
+        symbol [ activityInfo %activityInfo.26 125 12 24 ];
+        symbol [ ActivityMonitor %tmp.254 125 27 42 ];
+        %tmp.254 = getv ? :ActivityMonitor;
+        symbol [ getInfo %tmp.255 125 43 50 ];
+        %tmp.255 = getv function %tmp.254 :getInfo;
+        %tmp.256 = invoke %tmp.254 %tmp.255();
+        lputv %activityInfo.26 %tmp.256;
+        symbol [ activityInfo %activityInfo.26 125 12 24 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 127 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %userSteps.27 = local;
+        symbol [ userSteps %userSteps.27 127 12 21 ];
+        %tmp.257 = lgetv %activityInfo.26;
+        symbol [ activityInfo %tmp.257 127 24 36 ];
+        symbol [ steps %tmp.258 127 37 42 ];
+        %tmp.258 = getv %tmp.257 :steps;
+        lputv %userSteps.27 %tmp.258;
+        symbol [ userSteps %userSteps.27 127 12 21 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 133 8 ]
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_133_8_140_8_if_stmt:
+        %tmp.259 = lgetv %userSteps.27;
+        symbol [ userSteps %tmp.259 133 12 21 ];
+        %tmp.260 = 10000;
+        %tmp.261 = gte %tmp.259 %tmp.260;
+        bf %tmp.261 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_133_8_140_8_if_else_false;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_133_8_140_8_if_true:
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_133_32_138_8_start:
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 134 12 ]
+        %tmp.262 = lgetv %userSteps.27;
+        symbol [ userSteps %tmp.262 134 24 33 ];
+        %tmp.263 = 1000;
+        %tmp.264 = div %tmp.262 %tmp.263;
+        lputv %userSteps.27 %tmp.264;
+        symbol [ userSteps %userSteps.27 134 12 21 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 135 12 ]
+        %tmp.265 = lgetv %userSteps.27;
+        symbol [ userSteps %tmp.265 135 24 33 ];
+        symbol [ format %tmp.266 135 34 40 ];
+        %tmp.266 = getv function %tmp.265 :format;
+        %tmp.267 = "%.1f";
+        %tmp.268 = invoke %tmp.265 %tmp.266(%tmp.267);
+        lputv %userSteps.27 %tmp.268;
+        symbol [ userSteps %userSteps.27 135 12 21 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 136 12 ]
+        %tmp.269 = lgetv %userSteps.27;
+        symbol [ userSteps %tmp.269 136 24 33 ];
+        symbol [ toString %tmp.270 136 34 42 ];
+        %tmp.270 = getv function %tmp.269 :toString;
+        %tmp.271 = invoke %tmp.269 %tmp.270();
+        %tmp.272 = "k";
+        %tmp.273 = add %tmp.271 %tmp.272;
+        lputv %userSteps.27 %tmp.273;
+        symbol [ userSteps %userSteps.27 136 12 21 ];
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_133_32_138_8_stop:
+        goto @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_133_8_140_8_if_end;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_133_8_140_8_if_else_false:
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_138_15_140_8_start:
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 139 12 ]
+        %tmp.274 = lgetv %userSteps.27;
+        symbol [ userSteps %tmp.274 139 24 33 ];
+        symbol [ toString %tmp.275 139 34 42 ];
+        %tmp.275 = getv function %tmp.274 :toString;
+        %tmp.276 = invoke %tmp.274 %tmp.275();
+        lputv %userSteps.27 %tmp.276;
+        symbol [ userSteps %userSteps.27 139 12 21 ];
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_138_15_140_8_stop:
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_133_8_140_8_if_end:
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 144 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %timeDim.28 = local;
+        symbol [ timeDim %timeDim.28 144 12 19 ];
+        %tmp.277 = lgetv %dc;
+        symbol [ dc %tmp.277 144 22 24 ];
+        symbol [ getTextDimensions %tmp.278 144 25 42 ];
+        %tmp.278 = getv function %tmp.277 :getTextDimensions;
+        %tmp.279 = lgetv %timeString.17;
+        symbol [ timeString %tmp.279 144 43 53 ];
+        %tmp.280 = lgetv %largeFont.25;
+        symbol [ largeFont %tmp.280 144 55 64 ];
+        %tmp.281 = invoke %tmp.277 %tmp.278(%tmp.279, %tmp.280);
+        lputv %timeDim.28 %tmp.281;
+        symbol [ timeDim %timeDim.28 144 12 19 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 145 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %timeY.29 = local;
+        symbol [ timeY %timeY.29 145 12 17 ];
+        %tmp.282 = lgetv %timeDim.28;
+        symbol [ timeDim %tmp.282 145 20 27 ];
+        %tmp.283 = 1;
+        %tmp.284 = agetv %tmp.282 %tmp.283;
+        %tmp.285 = 2;
+        %tmp.286 = div %tmp.284 %tmp.285;
+        lputv %timeY.29 %tmp.286;
+        symbol [ timeY %timeY.29 145 12 17 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 148 8 ]
+        %tmp.287 = lgetv %dc;
+        symbol [ dc %tmp.287 148 8 10 ];
+        symbol [ setColor %tmp.288 148 11 19 ];
+        %tmp.288 = getv function %tmp.287 :setColor;
+        symbol [ Graphics %tmp.289 148 20 28 ];
+        %tmp.289 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.290 148 29 40 ];
+        %tmp.290 = getv %tmp.289 :COLOR_WHITE;
+        symbol [ Graphics %tmp.291 148 42 50 ];
+        %tmp.291 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.292 148 51 68 ];
+        %tmp.292 = getv %tmp.291 :COLOR_TRANSPARENT;
+        invoke %tmp.287 %tmp.288(%tmp.290, %tmp.292);
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 149 8 ]
+        %tmp.293 = lgetv %dc;
+        symbol [ dc %tmp.293 149 8 10 ];
+        symbol [ drawText %tmp.294 149 11 19 ];
+        %tmp.294 = getv function %tmp.293 :drawText;
+        %tmp.295 = lgetv %centerX.20;
+        symbol [ centerX %tmp.295 149 20 27 ];
+        %tmp.296 = lgetv %centerY.21;
+        symbol [ centerY %tmp.296 149 29 36 ];
+        %tmp.297 = lgetv %timeY.29;
+        symbol [ timeY %tmp.297 149 37 42 ];
+        %tmp.298 = sub %tmp.296 %tmp.297;
+        %tmp.299 = lgetv %largeFont.25;
+        symbol [ largeFont %tmp.299 149 44 53 ];
+        %tmp.300 = lgetv %timeString.17;
+        symbol [ timeString %tmp.300 149 55 65 ];
+        symbol [ Graphics %tmp.301 149 67 75 ];
+        %tmp.301 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.302 149 76 95 ];
+        %tmp.302 = getv %tmp.301 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.293 %tmp.294(%tmp.295, %tmp.298, %tmp.299, %tmp.300, %tmp.302);
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 153 8 ]
+        %tmp.303 = lgetv %dc;
+        symbol [ dc %tmp.303 153 8 10 ];
+        symbol [ setColor %tmp.304 153 11 19 ];
+        %tmp.304 = getv function %tmp.303 :setColor;
+        symbol [ Graphics %tmp.305 153 20 28 ];
+        %tmp.305 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.306 153 29 40 ];
+        %tmp.306 = getv %tmp.305 :COLOR_WHITE;
+        symbol [ Graphics %tmp.307 153 42 50 ];
+        %tmp.307 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.308 153 51 68 ];
+        %tmp.308 = getv %tmp.307 :COLOR_TRANSPARENT;
+        invoke %tmp.303 %tmp.304(%tmp.306, %tmp.308);
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 154 8 ]
+        %tmp.309 = lgetv %dc;
+        symbol [ dc %tmp.309 154 8 10 ];
+        symbol [ drawText %tmp.310 154 11 19 ];
+        %tmp.310 = getv function %tmp.309 :drawText;
+        %tmp.311 = lgetv %centerX.20;
+        symbol [ centerX %tmp.311 154 20 27 ];
+        %tmp.312 = lgetv %centerY.21;
+        symbol [ centerY %tmp.312 154 29 36 ];
+        %tmp.313 = .23;
+        %tmp.314 = mul %tmp.312 %tmp.313;
+        %tmp.315 = lgetv %medFont.24;
+        symbol [ medFont %tmp.315 154 42 49 ];
+        %tmp.316 = lgetv %weekdayArray.18;
+        symbol [ weekdayArray %tmp.316 154 51 63 ];
+        %tmp.317 = lgetv %today.4;
+        symbol [ today %tmp.317 154 64 69 ];
+        symbol [ day_of_week %tmp.318 154 70 81 ];
+        %tmp.318 = getv %tmp.317 :day_of_week;
+        %tmp.319 = agetv %tmp.316 %tmp.318;
+        %tmp.320 = " ";
+        %tmp.321 = add %tmp.319 %tmp.320;
+        %tmp.322 = lgetv %monthArray.19;
+        symbol [ monthArray %tmp.322 154 88 98 ];
+        %tmp.323 = lgetv %today.4;
+        symbol [ today %tmp.323 154 99 104 ];
+        symbol [ month %tmp.324 154 105 110 ];
+        %tmp.324 = getv %tmp.323 :month;
+        %tmp.325 = agetv %tmp.322 %tmp.324;
+        %tmp.326 = add %tmp.321 %tmp.325;
+        %tmp.327 = " ";
+        %tmp.328 = add %tmp.326 %tmp.327;
+        %tmp.329 = lgetv %today.4;
+        symbol [ today %tmp.329 154 117 122 ];
+        symbol [ day %tmp.330 154 123 126 ];
+        %tmp.330 = getv %tmp.329 :day;
+        %tmp.331 = add %tmp.328 %tmp.330;
+        symbol [ Graphics %tmp.332 154 128 136 ];
+        %tmp.332 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.333 154 137 156 ];
+        %tmp.333 = getv %tmp.332 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.309 %tmp.310(%tmp.311, %tmp.314, %tmp.315, %tmp.331, %tmp.333);
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 158 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %dateDim.30 = local;
+        symbol [ dateDim %dateDim.30 158 12 19 ];
+        %tmp.334 = lgetv %dc;
+        symbol [ dc %tmp.334 158 22 24 ];
+        symbol [ getTextDimensions %tmp.335 158 25 42 ];
+        %tmp.335 = getv function %tmp.334 :getTextDimensions;
+        %tmp.336 = lgetv %weekdayArray.18;
+        symbol [ weekdayArray %tmp.336 158 43 55 ];
+        %tmp.337 = lgetv %today.4;
+        symbol [ today %tmp.337 158 56 61 ];
+        symbol [ day_of_week %tmp.338 158 62 73 ];
+        %tmp.338 = getv %tmp.337 :day_of_week;
+        %tmp.339 = agetv %tmp.336 %tmp.338;
+        %tmp.340 = lgetv %medFont.24;
+        symbol [ medFont %tmp.340 158 76 83 ];
+        %tmp.341 = invoke %tmp.334 %tmp.335(%tmp.339, %tmp.340);
+        lputv %dateDim.30 %tmp.341;
+        symbol [ dateDim %dateDim.30 158 12 19 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 159 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %dateY.31 = local;
+        symbol [ dateY %dateY.31 159 12 17 ];
+        %tmp.342 = lgetv %dateDim.30;
+        symbol [ dateDim %tmp.342 159 20 27 ];
+        %tmp.343 = 1;
+        %tmp.344 = agetv %tmp.342 %tmp.343;
+        lputv %dateY.31 %tmp.344;
+        symbol [ dateY %dateY.31 159 12 17 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 160 8 ]
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_160_8_170_8_if_stmt:
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_160_12_160_46_begin:
+        %tmp.345 = lgetv %moonAge.16;
+        symbol [ moonAge %tmp.345 160 12 19 ];
+        %tmp.346 = 14;
+        %tmp.347 = 7;
+        %tmp.348 = add %tmp.346 %tmp.347;
+        %tmp.349 = gte %tmp.345 %tmp.348;
+        bf %tmp.349 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_160_8_170_8_if_false;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_160_31_160_46_true:
+        %tmp.350 = lgetv %moonAge.16;
+        symbol [ moonAge %tmp.350 160 31 38 ];
+        %tmp.351 = 14.5;
+        %tmp.352 = 8;
+        %tmp.353 = add %tmp.351 %tmp.352;
+        %tmp.354 = lt %tmp.350 %tmp.353;
+        push %tmp.354;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_160_31_160_46_end:
+        %tmp.355 = phi [%tmp.349 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_160_12_160_46_begin] [%tmp.354 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_160_31_160_46_true] [%tmp.355 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_160_31_160_46_end];
+        bf %tmp.355 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_160_8_170_8_if_false;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_160_8_170_8_if_true:
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_160_48_162_8_start:
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 161 12 ]
+        %tmp.356 = lgetv %dc;
+        symbol [ dc %tmp.356 161 12 14 ];
+        symbol [ drawText %tmp.357 161 15 23 ];
+        %tmp.357 = getv function %tmp.356 :drawText;
+        %tmp.358 = lgetv %centerX.20;
+        symbol [ centerX %tmp.358 161 24 31 ];
+        %tmp.359 = .3;
+        %tmp.360 = mul %tmp.358 %tmp.359;
+        %tmp.361 = lgetv %centerY.21;
+        symbol [ centerY %tmp.361 161 36 43 ];
+        %tmp.362 = .23;
+        %tmp.363 = mul %tmp.361 %tmp.362;
+        %tmp.364 = lgetv %dateY.31;
+        symbol [ dateY %tmp.364 161 48 53 ];
+        %tmp.365 = add %tmp.363 %tmp.364;
+        %tmp.366 = lgetv %iconsFont.22;
+        symbol [ iconsFont %tmp.366 161 55 64 ];
+        %tmp.367 = "$";
+        symbol [ Graphics %tmp.368 161 71 79 ];
+        %tmp.368 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.369 161 80 99 ];
+        %tmp.369 = getv %tmp.368 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.356 %tmp.357(%tmp.360, %tmp.365, %tmp.366, %tmp.367, %tmp.369);
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_160_48_162_8_stop:
+        goto @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_160_8_170_8_if_end;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_160_8_170_8_if_false:
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 162 15 ]
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_162_15_170_8_if_stmt:
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_162_19_162_55_begin:
+        %tmp.370 = lgetv %moonAge.16;
+        symbol [ moonAge %tmp.370 162 19 26 ];
+        %tmp.371 = 14.5;
+        %tmp.372 = 8;
+        %tmp.373 = add %tmp.371 %tmp.372;
+        %tmp.374 = gte %tmp.370 %tmp.373;
+        bf %tmp.374 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_162_15_170_8_if_false;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_162_40_162_55_true:
+        %tmp.375 = lgetv %moonAge.16;
+        symbol [ moonAge %tmp.375 162 40 47 ];
+        %tmp.376 = 14.5;
+        %tmp.377 = 9;
+        %tmp.378 = add %tmp.376 %tmp.377;
+        %tmp.379 = lt %tmp.375 %tmp.378;
+        push %tmp.379;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_162_40_162_55_end:
+        %tmp.380 = phi [%tmp.374 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_162_19_162_55_begin] [%tmp.379 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_162_40_162_55_true] [%tmp.380 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_162_40_162_55_end];
+        bf %tmp.380 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_162_15_170_8_if_false;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_162_15_170_8_if_true:
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_162_57_164_8_start:
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 163 12 ]
+        %tmp.381 = lgetv %dc;
+        symbol [ dc %tmp.381 163 12 14 ];
+        symbol [ drawText %tmp.382 163 15 23 ];
+        %tmp.382 = getv function %tmp.381 :drawText;
+        %tmp.383 = lgetv %centerX.20;
+        symbol [ centerX %tmp.383 163 24 31 ];
+        %tmp.384 = .5;
+        %tmp.385 = mul %tmp.383 %tmp.384;
+        %tmp.386 = lgetv %centerY.21;
+        symbol [ centerY %tmp.386 163 36 43 ];
+        %tmp.387 = .23;
+        %tmp.388 = mul %tmp.386 %tmp.387;
+        %tmp.389 = lgetv %dateY.31;
+        symbol [ dateY %tmp.389 163 48 53 ];
+        %tmp.390 = add %tmp.388 %tmp.389;
+        %tmp.391 = lgetv %iconsFont.22;
+        symbol [ iconsFont %tmp.391 163 55 64 ];
+        %tmp.392 = "$$$";
+        symbol [ Graphics %tmp.393 163 73 81 ];
+        %tmp.393 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.394 163 82 101 ];
+        %tmp.394 = getv %tmp.393 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.381 %tmp.382(%tmp.385, %tmp.390, %tmp.391, %tmp.392, %tmp.394);
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_162_57_164_8_stop:
+        goto @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_162_15_170_8_if_end;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_162_15_170_8_if_false:
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 164 15 ]
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_164_15_170_8_if_stmt:
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_164_19_164_55_begin:
+        %tmp.395 = lgetv %moonAge.16;
+        symbol [ moonAge %tmp.395 164 19 26 ];
+        %tmp.396 = 14.5;
+        %tmp.397 = 9;
+        %tmp.398 = add %tmp.396 %tmp.397;
+        %tmp.399 = gte %tmp.395 %tmp.398;
+        bf %tmp.399 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_164_15_170_8_if_false;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_164_40_164_55_true:
+        %tmp.400 = lgetv %moonAge.16;
+        symbol [ moonAge %tmp.400 164 40 47 ];
+        %tmp.401 = 14.5;
+        %tmp.402 = 10;
+        %tmp.403 = add %tmp.401 %tmp.402;
+        %tmp.404 = lt %tmp.400 %tmp.403;
+        push %tmp.404;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_164_40_164_55_end:
+        %tmp.405 = phi [%tmp.399 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_164_19_164_55_begin] [%tmp.404 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_164_40_164_55_true] [%tmp.405 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_164_40_164_55_end];
+        bf %tmp.405 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_164_15_170_8_if_false;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_164_15_170_8_if_true:
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_164_59_166_8_start:
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 165 12 ]
+        %tmp.406 = lgetv %dc;
+        symbol [ dc %tmp.406 165 12 14 ];
+        symbol [ drawText %tmp.407 165 15 23 ];
+        %tmp.407 = getv function %tmp.406 :drawText;
+        %tmp.408 = lgetv %centerX.20;
+        symbol [ centerX %tmp.408 165 24 31 ];
+        %tmp.409 = lgetv %centerY.21;
+        symbol [ centerY %tmp.409 165 33 40 ];
+        %tmp.410 = .23;
+        %tmp.411 = mul %tmp.409 %tmp.410;
+        %tmp.412 = lgetv %dateY.31;
+        symbol [ dateY %tmp.412 165 45 50 ];
+        %tmp.413 = add %tmp.411 %tmp.412;
+        %tmp.414 = lgetv %iconsFont.22;
+        symbol [ iconsFont %tmp.414 165 52 61 ];
+        %tmp.415 = "$$$$";
+        symbol [ Graphics %tmp.416 165 71 79 ];
+        %tmp.416 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.417 165 80 99 ];
+        %tmp.417 = getv %tmp.416 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.406 %tmp.407(%tmp.408, %tmp.413, %tmp.414, %tmp.415, %tmp.417);
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_164_59_166_8_stop:
+        goto @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_164_15_170_8_if_end;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_164_15_170_8_if_false:
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 166 15 ]
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_166_15_170_8_if_stmt:
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_166_19_166_56_begin:
+        %tmp.418 = lgetv %moonAge.16;
+        symbol [ moonAge %tmp.418 166 19 26 ];
+        %tmp.419 = 14.5;
+        %tmp.420 = 10;
+        %tmp.421 = add %tmp.419 %tmp.420;
+        %tmp.422 = gte %tmp.418 %tmp.421;
+        bf %tmp.422 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_166_15_170_8_if_false;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_166_41_166_56_true:
+        %tmp.423 = lgetv %moonAge.16;
+        symbol [ moonAge %tmp.423 166 41 48 ];
+        %tmp.424 = 14.5;
+        %tmp.425 = 11;
+        %tmp.426 = add %tmp.424 %tmp.425;
+        %tmp.427 = lt %tmp.423 %tmp.426;
+        push %tmp.427;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_166_41_166_56_end:
+        %tmp.428 = phi [%tmp.422 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_166_19_166_56_begin] [%tmp.427 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_166_41_166_56_true] [%tmp.428 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_166_41_166_56_end];
+        bf %tmp.428 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_166_15_170_8_if_false;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_166_15_170_8_if_true:
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_166_60_168_8_start:
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 167 12 ]
+        %tmp.429 = lgetv %dc;
+        symbol [ dc %tmp.429 167 12 14 ];
+        symbol [ drawText %tmp.430 167 15 23 ];
+        %tmp.430 = getv function %tmp.429 :drawText;
+        %tmp.431 = lgetv %centerX.20;
+        symbol [ centerX %tmp.431 167 24 31 ];
+        %tmp.432 = 1.5;
+        %tmp.433 = mul %tmp.431 %tmp.432;
+        %tmp.434 = lgetv %centerY.21;
+        symbol [ centerY %tmp.434 167 37 44 ];
+        %tmp.435 = .23;
+        %tmp.436 = mul %tmp.434 %tmp.435;
+        %tmp.437 = lgetv %dateY.31;
+        symbol [ dateY %tmp.437 167 49 54 ];
+        %tmp.438 = add %tmp.436 %tmp.437;
+        %tmp.439 = lgetv %iconsFont.22;
+        symbol [ iconsFont %tmp.439 167 56 65 ];
+        %tmp.440 = "$$$";
+        symbol [ Graphics %tmp.441 167 74 82 ];
+        %tmp.441 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.442 167 83 102 ];
+        %tmp.442 = getv %tmp.441 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.429 %tmp.430(%tmp.433, %tmp.438, %tmp.439, %tmp.440, %tmp.442);
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_166_60_168_8_stop:
+        goto @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_166_15_170_8_if_end;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_166_15_170_8_if_false:
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 168 15 ]
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_168_15_170_8_if_stmt:
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_168_19_168_56_begin:
+        %tmp.443 = lgetv %moonAge.16;
+        symbol [ moonAge %tmp.443 168 19 26 ];
+        %tmp.444 = 14.5;
+        %tmp.445 = 11;
+        %tmp.446 = add %tmp.444 %tmp.445;
+        %tmp.447 = gte %tmp.443 %tmp.446;
+        bf %tmp.447 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_168_15_170_8_if_end;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_168_41_168_56_true:
+        %tmp.448 = lgetv %moonAge.16;
+        symbol [ moonAge %tmp.448 168 41 48 ];
+        %tmp.449 = 14.5;
+        %tmp.450 = 12;
+        %tmp.451 = add %tmp.449 %tmp.450;
+        %tmp.452 = lt %tmp.448 %tmp.451;
+        push %tmp.452;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_168_41_168_56_end:
+        %tmp.453 = phi [%tmp.447 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_168_19_168_56_begin] [%tmp.452 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_168_41_168_56_true] [%tmp.453 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_168_41_168_56_end];
+        bf %tmp.453 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_168_15_170_8_if_end;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_168_15_170_8_if_true:
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_168_60_170_8_start:
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 169 12 ]
+        %tmp.454 = lgetv %dc;
+        symbol [ dc %tmp.454 169 12 14 ];
+        symbol [ drawText %tmp.455 169 15 23 ];
+        %tmp.455 = getv function %tmp.454 :drawText;
+        %tmp.456 = lgetv %centerX.20;
+        symbol [ centerX %tmp.456 169 24 31 ];
+        %tmp.457 = 1.7;
+        %tmp.458 = mul %tmp.456 %tmp.457;
+        %tmp.459 = lgetv %centerY.21;
+        symbol [ centerY %tmp.459 169 37 44 ];
+        %tmp.460 = .23;
+        %tmp.461 = mul %tmp.459 %tmp.460;
+        %tmp.462 = lgetv %dateY.31;
+        symbol [ dateY %tmp.462 169 49 54 ];
+        %tmp.463 = add %tmp.461 %tmp.462;
+        %tmp.464 = lgetv %iconsFont.22;
+        symbol [ iconsFont %tmp.464 169 56 65 ];
+        %tmp.465 = "$";
+        symbol [ Graphics %tmp.466 169 72 80 ];
+        %tmp.466 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.467 169 81 100 ];
+        %tmp.467 = getv %tmp.466 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.454 %tmp.455(%tmp.458, %tmp.463, %tmp.464, %tmp.465, %tmp.467);
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_168_60_170_8_stop:
+        goto @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_168_15_170_8_if_end;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_168_15_170_8_if_end:
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_166_15_170_8_if_end:
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_164_15_170_8_if_end:
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_162_15_170_8_if_end:
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_160_8_170_8_if_end:
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 173 8 ]
+        %tmp.468 = lgetv %dc;
+        symbol [ dc %tmp.468 173 8 10 ];
+        symbol [ setColor %tmp.469 173 11 19 ];
+        %tmp.469 = getv function %tmp.468 :setColor;
+        symbol [ Graphics %tmp.470 173 20 28 ];
+        %tmp.470 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.471 173 29 40 ];
+        %tmp.471 = getv %tmp.470 :COLOR_WHITE;
+        symbol [ Graphics %tmp.472 173 42 50 ];
+        %tmp.472 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.473 173 51 68 ];
+        %tmp.473 = getv %tmp.472 :COLOR_TRANSPARENT;
+        invoke %tmp.468 %tmp.469(%tmp.471, %tmp.473);
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 174 8 ]
+        %tmp.474 = lgetv %dc;
+        symbol [ dc %tmp.474 174 8 10 ];
+        symbol [ drawText %tmp.475 174 11 19 ];
+        %tmp.475 = getv function %tmp.474 :drawText;
+        %tmp.476 = lgetv %centerX.20;
+        symbol [ centerX %tmp.476 174 20 27 ];
+        %tmp.477 = .5;
+        %tmp.478 = mul %tmp.476 %tmp.477;
+        %tmp.479 = lgetv %centerY.21;
+        symbol [ centerY %tmp.479 174 32 39 ];
+        %tmp.480 = 100;
+        %tmp.481 = add %tmp.479 %tmp.480;
+        %tmp.482 = lgetv %smallFont.23;
+        symbol [ smallFont %tmp.482 174 45 54 ];
+        %tmp.483 = lgetv %userSteps.27;
+        symbol [ userSteps %tmp.483 174 56 65 ];
+        symbol [ Graphics %tmp.484 174 67 75 ];
+        %tmp.484 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_LEFT %tmp.485 174 76 93 ];
+        %tmp.485 = getv %tmp.484 :TEXT_JUSTIFY_LEFT;
+        invoke %tmp.474 %tmp.475(%tmp.478, %tmp.481, %tmp.482, %tmp.483, %tmp.485);
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 177 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %stepsDim.32 = local;
+        symbol [ stepsDim %stepsDim.32 177 12 20 ];
+        %tmp.486 = lgetv %dc;
+        symbol [ dc %tmp.486 177 23 25 ];
+        symbol [ getTextDimensions %tmp.487 177 26 43 ];
+        %tmp.487 = getv function %tmp.486 :getTextDimensions;
+        %tmp.488 = "!";
+        %tmp.489 = lgetv %iconsFont.22;
+        symbol [ iconsFont %tmp.489 177 49 58 ];
+        %tmp.490 = invoke %tmp.486 %tmp.487(%tmp.488, %tmp.489);
+        lputv %stepsDim.32 %tmp.490;
+        symbol [ stepsDim %stepsDim.32 177 12 20 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 179 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %stepsX.33 = local;
+        symbol [ stepsX %stepsX.33 179 12 18 ];
+        %tmp.491 = lgetv %centerX.20;
+        symbol [ centerX %tmp.491 179 22 29 ];
+        %tmp.492 = .5;
+        %tmp.493 = mul %tmp.491 %tmp.492;
+        %tmp.494 = 3;
+        %tmp.495 = sub %tmp.493 %tmp.494;
+        %tmp.496 = lgetv %stepsDim.32;
+        symbol [ stepsDim %tmp.496 179 39 47 ];
+        %tmp.497 = 0;
+        %tmp.498 = agetv %tmp.496 %tmp.497;
+        %tmp.499 = 2;
+        %tmp.500 = div %tmp.498 %tmp.499;
+        %tmp.501 = sub %tmp.495 %tmp.500;
+        lputv %stepsX.33 %tmp.501;
+        symbol [ stepsX %stepsX.33 179 12 18 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 180 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %stepsY.34 = local;
+        symbol [ stepsY %stepsY.34 180 12 18 ];
+        %tmp.502 = lgetv %centerY.21;
+        symbol [ centerY %tmp.502 180 22 29 ];
+        %tmp.503 = 100;
+        %tmp.504 = add %tmp.502 %tmp.503;
+        lputv %stepsY.34 %tmp.504;
+        symbol [ stepsY %stepsY.34 180 12 18 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 182 8 ]
+        %tmp.505 = lgetv %dc;
+        symbol [ dc %tmp.505 182 8 10 ];
+        symbol [ setColor %tmp.506 182 11 19 ];
+        %tmp.506 = getv function %tmp.505 :setColor;
+        %tmp.507 = 0xffffff;
+        symbol [ Graphics %tmp.508 182 30 38 ];
+        %tmp.508 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.509 182 39 56 ];
+        %tmp.509 = getv %tmp.508 :COLOR_TRANSPARENT;
+        invoke %tmp.505 %tmp.506(%tmp.507, %tmp.509);
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 183 8 ]
+        %tmp.510 = lgetv %dc;
+        symbol [ dc %tmp.510 183 8 10 ];
+        symbol [ drawText %tmp.511 183 11 19 ];
+        %tmp.511 = getv function %tmp.510 :drawText;
+        %tmp.512 = lgetv %stepsX.33;
+        symbol [ stepsX %tmp.512 183 20 26 ];
+        %tmp.513 = lgetv %stepsY.34;
+        symbol [ stepsY %tmp.513 183 28 34 ];
+        %tmp.514 = lgetv %iconsFont.22;
+        symbol [ iconsFont %tmp.514 183 37 46 ];
+        %tmp.515 = "!";
+        symbol [ Graphics %tmp.516 183 53 61 ];
+        %tmp.516 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.517 183 62 81 ];
+        %tmp.517 = getv %tmp.516 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.510 %tmp.511(%tmp.512, %tmp.513, %tmp.514, %tmp.515, %tmp.517);
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 188 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %batteryPercent.35 = local;
+        symbol [ batteryPercent %batteryPercent.35 188 12 26 ];
+        symbol [ System %tmp.518 188 29 35 ];
+        %tmp.518 = getm $.Toybox.System;
+        symbol [ getSystemStats %tmp.519 188 36 50 ];
+        %tmp.519 = getv function %tmp.518 :getSystemStats;
+        %tmp.520 = invoke %tmp.518 %tmp.519();
+        symbol [ battery %tmp.521 188 53 60 ];
+        %tmp.521 = getv %tmp.520 :battery;
+        lputv %batteryPercent.35 %tmp.521;
+        symbol [ batteryPercent %batteryPercent.35 188 12 26 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 190 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %batteryText.36 = local;
+        symbol [ batteryText %batteryText.36 190 12 23 ];
+        symbol [ Lang %tmp.522 190 26 30 ];
+        %tmp.522 = getm $.Toybox.Lang;
+        symbol [ format %tmp.523 190 31 37 ];
+        %tmp.523 = getv function %tmp.522 :format;
+        %tmp.524 = "$1$%";
+        %tmp.525 = newa 1;
+        %tmp.526 = lgetv %batteryPercent.35;
+        symbol [ batteryPercent %tmp.526 190 47 61 ];
+        symbol [ format %tmp.527 190 62 68 ];
+        %tmp.527 = getv function %tmp.526 :format;
+        %tmp.528 = "%2d";
+        %tmp.529 = invoke %tmp.526 %tmp.527(%tmp.528);
+        %tmp.530 = dup %tmp.525;
+        %tmp.531 = aputv %tmp.530 0 %tmp.529;
+        %tmp.532 = invoke %tmp.522 %tmp.523(%tmp.524, %tmp.531);
+        lputv %batteryText.36 %tmp.532;
+        symbol [ batteryText %batteryText.36 190 12 23 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 191 8 ]
+        %tmp.533 = lgetv %dc;
+        symbol [ dc %tmp.533 191 8 10 ];
+        symbol [ drawText %tmp.534 191 11 19 ];
+        %tmp.534 = getv function %tmp.533 :drawText;
+        %tmp.535 = lgetv %centerX.20;
+        symbol [ centerX %tmp.535 191 20 27 ];
+        %tmp.536 = lgetv %centerY.21;
+        symbol [ centerY %tmp.536 191 29 36 ];
+        %tmp.537 = 1.75;
+        %tmp.538 = mul %tmp.536 %tmp.537;
+        %tmp.539 = lgetv %smallFont.23;
+        symbol [ smallFont %tmp.539 191 43 52 ];
+        %tmp.540 = lgetv %batteryText.36;
+        symbol [ batteryText %tmp.540 191 54 65 ];
+        symbol [ Graphics %tmp.541 191 67 75 ];
+        %tmp.541 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_LEFT %tmp.542 191 76 93 ];
+        %tmp.542 = getv %tmp.541 :TEXT_JUSTIFY_LEFT;
+        invoke %tmp.533 %tmp.534(%tmp.535, %tmp.538, %tmp.539, %tmp.540, %tmp.542);
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 194 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %batteryDim.37 = local;
+        symbol [ batteryDim %batteryDim.37 194 12 22 ];
+        %tmp.543 = lgetv %dc;
+        symbol [ dc %tmp.543 194 25 27 ];
+        symbol [ getTextDimensions %tmp.544 194 28 45 ];
+        %tmp.544 = getv function %tmp.543 :getTextDimensions;
+        %tmp.545 = lgetv %batteryText.36;
+        symbol [ batteryText %tmp.545 194 46 57 ];
+        %tmp.546 = lgetv %smallFont.23;
+        symbol [ smallFont %tmp.546 194 59 68 ];
+        %tmp.547 = invoke %tmp.543 %tmp.544(%tmp.545, %tmp.546);
+        lputv %batteryDim.37 %tmp.547;
+        symbol [ batteryDim %batteryDim.37 194 12 22 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 195 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %rectangleHeight.38 = local;
+        symbol [ rectangleHeight %rectangleHeight.38 195 12 27 ];
+        %tmp.548 = lgetv %batteryDim.37;
+        symbol [ batteryDim %tmp.548 195 30 40 ];
+        %tmp.549 = 1;
+        %tmp.550 = agetv %tmp.548 %tmp.549;
+        %tmp.551 = 2;
+        %tmp.552 = div %tmp.550 %tmp.551;
+        lputv %rectangleHeight.38 %tmp.552;
+        symbol [ rectangleHeight %rectangleHeight.38 195 12 27 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 196 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %rectangleX.39 = local;
+        symbol [ rectangleX %rectangleX.39 196 12 22 ];
+        %tmp.553 = lgetv %centerX.20;
+        symbol [ centerX %tmp.553 196 26 33 ];
+        %tmp.554 = 40;
+        %tmp.555 = sub %tmp.553 %tmp.554;
+        lputv %rectangleX.39 %tmp.555;
+        symbol [ rectangleX %rectangleX.39 196 12 22 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 197 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %rectangleY.40 = local;
+        symbol [ rectangleY %rectangleY.40 197 12 22 ];
+        %tmp.556 = lgetv %centerY.21;
+        symbol [ centerY %tmp.556 197 25 32 ];
+        %tmp.557 = 1.75;
+        %tmp.558 = mul %tmp.556 %tmp.557;
+        %tmp.559 = lgetv %batteryDim.37;
+        symbol [ batteryDim %tmp.559 197 40 50 ];
+        %tmp.560 = 1;
+        %tmp.561 = agetv %tmp.559 %tmp.560;
+        %tmp.562 = .3;
+        %tmp.563 = mul %tmp.561 %tmp.562;
+        %tmp.564 = add %tmp.558 %tmp.563;
+        lputv %rectangleY.40 %tmp.564;
+        symbol [ rectangleY %rectangleY.40 197 12 22 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 199 8 ]
+        %tmp.565 = lgetv %dc;
+        symbol [ dc %tmp.565 199 8 10 ];
+        symbol [ setColor %tmp.566 199 11 19 ];
+        %tmp.566 = getv function %tmp.565 :setColor;
+        %tmp.567 = 0xffffff;
+        symbol [ Graphics %tmp.568 199 30 38 ];
+        %tmp.568 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.569 199 39 56 ];
+        %tmp.569 = getv %tmp.568 :COLOR_TRANSPARENT;
+        invoke %tmp.565 %tmp.566(%tmp.567, %tmp.569);
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 200 8 ]
+        %tmp.570 = lgetv %dc;
+        symbol [ dc %tmp.570 200 8 10 ];
+        symbol [ fillRoundedRectangle %tmp.571 200 11 31 ];
+        %tmp.571 = getv function %tmp.570 :fillRoundedRectangle;
+        %tmp.572 = lgetv %rectangleX.39;
+        symbol [ rectangleX %tmp.572 200 32 42 ];
+        %tmp.573 = lgetv %rectangleY.40;
+        symbol [ rectangleY %tmp.573 200 44 54 ];
+        %tmp.574 = 30;
+        %tmp.575 = lgetv %rectangleHeight.38;
+        symbol [ rectangleHeight %tmp.575 200 60 75 ];
+        %tmp.576 = 2;
+        invoke %tmp.570 %tmp.571(%tmp.572, %tmp.573, %tmp.574, %tmp.575, %tmp.576);
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 203 8 ]
+        %tmp.577 = lgetv %dc;
+        symbol [ dc %tmp.577 203 8 10 ];
+        symbol [ setColor %tmp.578 203 11 19 ];
+        %tmp.578 = getv function %tmp.577 :setColor;
+        %tmp.579 = 0xffffff;
+        symbol [ Graphics %tmp.580 203 30 38 ];
+        %tmp.580 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.581 203 39 56 ];
+        %tmp.581 = getv %tmp.580 :COLOR_TRANSPARENT;
+        invoke %tmp.577 %tmp.578(%tmp.579, %tmp.581);
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 204 8 ]
+        %tmp.582 = lgetv %dc;
+        symbol [ dc %tmp.582 204 8 10 ];
+        symbol [ fillRoundedRectangle %tmp.583 204 11 31 ];
+        %tmp.583 = getv function %tmp.582 :fillRoundedRectangle;
+        %tmp.584 = lgetv %rectangleX.39;
+        symbol [ rectangleX %tmp.584 204 32 42 ];
+        %tmp.585 = 32;
+        %tmp.586 = add %tmp.584 %tmp.585;
+        %tmp.587 = lgetv %rectangleY.40;
+        symbol [ rectangleY %tmp.587 204 47 57 ];
+        %tmp.588 = 3;
+        %tmp.589 = add %tmp.587 %tmp.588;
+        %tmp.590 = 3;
+        %tmp.591 = 10;
+        %tmp.592 = 2;
+        invoke %tmp.582 %tmp.583(%tmp.586, %tmp.589, %tmp.590, %tmp.591, %tmp.592);
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 207 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %fillX.41 = local;
+        symbol [ fillX %fillX.41 207 12 17 ];
+        %tmp.593 = 30;
+        lputv %fillX.41 %tmp.593;
+        symbol [ fillX %fillX.41 207 12 17 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 210 8 ]
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_210_8_238_8_if_stmt:
+        %tmp.594 = lgetv %batteryPercent.35;
+        symbol [ batteryPercent %tmp.594 210 12 26 ];
+        %tmp.595 = 50;
+        %tmp.596 = gte %tmp.594 %tmp.595;
+        bf %tmp.596 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_210_8_238_8_if_false;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_210_8_238_8_if_true:
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_210_34_219_8_start:
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 213 12 ]
+        %tmp.597 = lgetv %dc;
+        symbol [ dc %tmp.597 213 12 14 ];
+        symbol [ setColor %tmp.598 213 15 23 ];
+        %tmp.598 = getv function %tmp.597 :setColor;
+        %tmp.599 = 0x13e04e;
+        symbol [ Graphics %tmp.600 213 34 42 ];
+        %tmp.600 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.601 213 43 60 ];
+        %tmp.601 = getv %tmp.600 :COLOR_TRANSPARENT;
+        invoke %tmp.597 %tmp.598(%tmp.599, %tmp.601);
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 215 12 ]
+        %tmp.602 = 30;
+        %tmp.603 = lgetv %batteryPercent.35;
+        symbol [ batteryPercent %tmp.603 215 24 38 ];
+        %tmp.604 = 100.0;
+        %tmp.605 = div %tmp.603 %tmp.604;
+        %tmp.606 = mul %tmp.602 %tmp.605;
+        lputv %fillX.41 %tmp.606;
+        symbol [ fillX %fillX.41 215 12 17 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 217 12 ]
+        %tmp.607 = lgetv %dc;
+        symbol [ dc %tmp.607 217 12 14 ];
+        symbol [ fillRoundedRectangle %tmp.608 217 15 35 ];
+        %tmp.608 = getv function %tmp.607 :fillRoundedRectangle;
+        %tmp.609 = lgetv %rectangleX.39;
+        symbol [ rectangleX %tmp.609 217 36 46 ];
+        %tmp.610 = lgetv %rectangleY.40;
+        symbol [ rectangleY %tmp.610 217 48 58 ];
+        %tmp.611 = lgetv %fillX.41;
+        symbol [ fillX %tmp.611 217 60 65 ];
+        %tmp.612 = lgetv %rectangleHeight.38;
+        symbol [ rectangleHeight %tmp.612 217 67 82 ];
+        %tmp.613 = 2;
+        invoke %tmp.607 %tmp.608(%tmp.609, %tmp.610, %tmp.611, %tmp.612, %tmp.613);
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_210_34_219_8_stop:
+        goto @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_210_8_238_8_if_end;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_210_8_238_8_if_false:
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 219 15 ]
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_219_15_238_8_if_stmt:
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_219_19_219_59_begin:
+        %tmp.614 = lgetv %batteryPercent.35;
+        symbol [ batteryPercent %tmp.614 219 19 33 ];
+        %tmp.615 = 50;
+        %tmp.616 = lt %tmp.614 %tmp.615;
+        bf %tmp.616 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_219_15_238_8_if_else_false;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_219_42_219_59_true:
+        %tmp.617 = lgetv %batteryPercent.35;
+        symbol [ batteryPercent %tmp.617 219 42 56 ];
+        %tmp.618 = 25;
+        %tmp.619 = gt %tmp.617 %tmp.618;
+        push %tmp.619;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_219_42_219_59_end:
+        %tmp.620 = phi [%tmp.616 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_219_19_219_59_begin] [%tmp.619 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_219_42_219_59_true] [%tmp.620 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_219_42_219_59_end];
+        bf %tmp.620 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_219_15_238_8_if_else_false;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_219_15_238_8_if_true:
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_219_63_229_8_start:
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 221 12 ]
+        %tmp.621 = lgetv %dc;
+        symbol [ dc %tmp.621 221 12 14 ];
+        symbol [ setColor %tmp.622 221 15 23 ];
+        %tmp.622 = getv function %tmp.621 :setColor;
+        %tmp.623 = 0xf0ef51;
+        symbol [ Graphics %tmp.624 221 34 42 ];
+        %tmp.624 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.625 221 43 60 ];
+        %tmp.625 = getv %tmp.624 :COLOR_TRANSPARENT;
+        invoke %tmp.621 %tmp.622(%tmp.623, %tmp.625);
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 223 12 ]
+        %tmp.626 = 30;
+        %tmp.627 = lgetv %batteryPercent.35;
+        symbol [ batteryPercent %tmp.627 223 24 38 ];
+        %tmp.628 = 100.0;
+        %tmp.629 = div %tmp.627 %tmp.628;
+        %tmp.630 = mul %tmp.626 %tmp.629;
+        lputv %fillX.41 %tmp.630;
+        symbol [ fillX %fillX.41 223 12 17 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 228 12 ]
+        %tmp.631 = lgetv %dc;
+        symbol [ dc %tmp.631 228 12 14 ];
+        symbol [ fillRoundedRectangle %tmp.632 228 15 35 ];
+        %tmp.632 = getv function %tmp.631 :fillRoundedRectangle;
+        %tmp.633 = lgetv %rectangleX.39;
+        symbol [ rectangleX %tmp.633 228 36 46 ];
+        %tmp.634 = lgetv %rectangleY.40;
+        symbol [ rectangleY %tmp.634 228 48 58 ];
+        %tmp.635 = lgetv %fillX.41;
+        symbol [ fillX %tmp.635 228 60 65 ];
+        %tmp.636 = lgetv %rectangleHeight.38;
+        symbol [ rectangleHeight %tmp.636 228 67 82 ];
+        %tmp.637 = 2;
+        invoke %tmp.631 %tmp.632(%tmp.633, %tmp.634, %tmp.635, %tmp.636, %tmp.637);
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_219_63_229_8_stop:
+        goto @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_219_15_238_8_if_end;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_219_15_238_8_if_else_false:
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_229_15_238_8_start:
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 232 12 ]
+        %tmp.638 = lgetv %dc;
+        symbol [ dc %tmp.638 232 12 14 ];
+        symbol [ setColor %tmp.639 232 15 23 ];
+        %tmp.639 = getv function %tmp.638 :setColor;
+        %tmp.640 = 0xf01b49;
+        symbol [ Graphics %tmp.641 232 34 42 ];
+        %tmp.641 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.642 232 43 60 ];
+        %tmp.642 = getv %tmp.641 :COLOR_TRANSPARENT;
+        invoke %tmp.638 %tmp.639(%tmp.640, %tmp.642);
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 234 12 ]
+        %tmp.643 = 30;
+        %tmp.644 = lgetv %batteryPercent.35;
+        symbol [ batteryPercent %tmp.644 234 24 38 ];
+        %tmp.645 = 100.0;
+        %tmp.646 = div %tmp.644 %tmp.645;
+        %tmp.647 = mul %tmp.643 %tmp.646;
+        lputv %fillX.41 %tmp.647;
+        symbol [ fillX %fillX.41 234 12 17 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 236 12 ]
+        %tmp.648 = lgetv %dc;
+        symbol [ dc %tmp.648 236 12 14 ];
+        symbol [ fillRoundedRectangle %tmp.649 236 15 35 ];
+        %tmp.649 = getv function %tmp.648 :fillRoundedRectangle;
+        %tmp.650 = lgetv %rectangleX.39;
+        symbol [ rectangleX %tmp.650 236 36 46 ];
+        %tmp.651 = lgetv %rectangleY.40;
+        symbol [ rectangleY %tmp.651 236 48 58 ];
+        %tmp.652 = lgetv %fillX.41;
+        symbol [ fillX %tmp.652 236 60 65 ];
+        %tmp.653 = lgetv %rectangleHeight.38;
+        symbol [ rectangleHeight %tmp.653 236 67 82 ];
+        %tmp.654 = 2;
+        invoke %tmp.648 %tmp.649(%tmp.650, %tmp.651, %tmp.652, %tmp.653, %tmp.654);
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_229_15_238_8_stop:
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_219_15_238_8_if_end:
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_210_8_238_8_if_end:
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 240 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %currentLocation.42 = local;
+        symbol [ currentLocation %currentLocation.42 240 12 27 ];
+        symbol [ Weather %tmp.655 240 30 37 ];
+        %tmp.655 = getm $.Toybox.Weather;
+        symbol [ getCurrentConditions %tmp.656 240 38 58 ];
+        %tmp.656 = getv function %tmp.655 :getCurrentConditions;
+        %tmp.657 = invoke %tmp.655 %tmp.656();
+        symbol [ observationLocationPosition %tmp.658 240 61 88 ];
+        %tmp.658 = getv %tmp.657 :observationLocationPosition;
+        lputv %currentLocation.42 %tmp.658;
+        symbol [ currentLocation %currentLocation.42 240 12 27 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 241 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %sunriseTime.43 = local;
+        symbol [ sunriseTime %sunriseTime.43 241 12 23 ];
+        symbol [ Weather %tmp.659 241 26 33 ];
+        %tmp.659 = getm $.Toybox.Weather;
+        symbol [ getSunrise %tmp.660 241 34 44 ];
+        %tmp.660 = getv function %tmp.659 :getSunrise;
+        %tmp.661 = lgetv %currentLocation.42;
+        symbol [ currentLocation %tmp.661 241 45 60 ];
+        symbol [ Time %tmp.663 241 62 66 ];
+        %tmp.663 = getv ? :Time;
+        symbol [ now %tmp.664 241 67 70 ];
+        %tmp.664 = getv function %tmp.663 :now;
+        %tmp.665 = invoke %tmp.663 %tmp.664();
+        %tmp.666 = invoke %tmp.659 %tmp.660(%tmp.661, %tmp.665);
+        lputv %sunriseTime.43 %tmp.666;
+        symbol [ sunriseTime %sunriseTime.43 241 12 23 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 242 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %sunsetTime.44 = local;
+        symbol [ sunsetTime %sunsetTime.44 242 12 22 ];
+        symbol [ Weather %tmp.667 242 25 32 ];
+        %tmp.667 = getm $.Toybox.Weather;
+        symbol [ getSunset %tmp.668 242 33 42 ];
+        %tmp.668 = getv function %tmp.667 :getSunset;
+        %tmp.669 = lgetv %currentLocation.42;
+        symbol [ currentLocation %tmp.669 242 43 58 ];
+        symbol [ Time %tmp.671 242 60 64 ];
+        %tmp.671 = getv ? :Time;
+        symbol [ now %tmp.672 242 65 68 ];
+        %tmp.672 = getv function %tmp.671 :now;
+        %tmp.673 = invoke %tmp.671 %tmp.672();
+        %tmp.674 = invoke %tmp.667 %tmp.668(%tmp.669, %tmp.673);
+        lputv %sunsetTime.44 %tmp.674;
+        symbol [ sunsetTime %sunsetTime.44 242 12 22 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 244 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %sunriseInfo.45 = local;
+        symbol [ sunriseInfo %sunriseInfo.45 244 12 23 ];
+        symbol [ Gregorian %tmp.675 244 26 35 ];
+        %tmp.675 = getm $.Toybox.Time.Gregorian;
+        symbol [ info %tmp.676 244 36 40 ];
+        %tmp.676 = getv function %tmp.675 :info;
+        %tmp.677 = lgetv %sunriseTime.43;
+        symbol [ sunriseTime %tmp.677 244 41 52 ];
+        symbol [ Time %tmp.679 244 54 58 ];
+        %tmp.679 = getv ? :Time;
+        symbol [ FORMAT_SHORT %tmp.680 244 59 71 ];
+        %tmp.680 = getv %tmp.679 :FORMAT_SHORT;
+        %tmp.681 = invoke %tmp.675 %tmp.676(%tmp.677, %tmp.680);
+        lputv %sunriseInfo.45 %tmp.681;
+        symbol [ sunriseInfo %sunriseInfo.45 244 12 23 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 245 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %sunsetInfo.46 = local;
+        symbol [ sunsetInfo %sunsetInfo.46 245 12 22 ];
+        symbol [ Gregorian %tmp.682 245 25 34 ];
+        %tmp.682 = getm $.Toybox.Time.Gregorian;
+        symbol [ info %tmp.683 245 35 39 ];
+        %tmp.683 = getv function %tmp.682 :info;
+        %tmp.684 = lgetv %sunsetTime.44;
+        symbol [ sunsetTime %tmp.684 245 40 50 ];
+        symbol [ Time %tmp.686 245 52 56 ];
+        %tmp.686 = getv ? :Time;
+        symbol [ FORMAT_SHORT %tmp.687 245 57 69 ];
+        %tmp.687 = getv %tmp.686 :FORMAT_SHORT;
+        %tmp.688 = invoke %tmp.682 %tmp.683(%tmp.684, %tmp.687);
+        lputv %sunsetInfo.46 %tmp.688;
+        symbol [ sunsetInfo %sunsetInfo.46 245 12 22 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 247 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %sunriseHour.47 = local;
+        symbol [ sunriseHour %sunriseHour.47 247 12 23 ];
+        %tmp.689 = lgetv %sunriseInfo.45;
+        symbol [ sunriseInfo %tmp.689 247 26 37 ];
+        symbol [ hour %tmp.690 247 38 42 ];
+        %tmp.690 = getv %tmp.689 :hour;
+        lputv %sunriseHour.47 %tmp.690;
+        symbol [ sunriseHour %sunriseHour.47 247 12 23 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 248 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %sunriseMin.48 = local;
+        symbol [ sunriseMin %sunriseMin.48 248 12 22 ];
+        %tmp.691 = lgetv %sunriseInfo.45;
+        symbol [ sunriseInfo %tmp.691 248 25 36 ];
+        symbol [ min %tmp.692 248 37 40 ];
+        %tmp.692 = getv %tmp.691 :min;
+        lputv %sunriseMin.48 %tmp.692;
+        symbol [ sunriseMin %sunriseMin.48 248 12 22 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 249 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %sunsetHour.49 = local;
+        symbol [ sunsetHour %sunsetHour.49 249 12 22 ];
+        %tmp.693 = lgetv %sunsetInfo.46;
+        symbol [ sunsetInfo %tmp.693 249 25 35 ];
+        symbol [ hour %tmp.694 249 36 40 ];
+        %tmp.694 = getv %tmp.693 :hour;
+        lputv %sunsetHour.49 %tmp.694;
+        symbol [ sunsetHour %sunsetHour.49 249 12 22 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 250 8 ]
+        [ "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_start" "C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop" ]
+        %sunsetMin.50 = local;
+        symbol [ sunsetMin %sunsetMin.50 250 12 21 ];
+        %tmp.695 = lgetv %sunsetInfo.46;
+        symbol [ sunsetInfo %tmp.695 250 24 34 ];
+        symbol [ min %tmp.696 250 35 38 ];
+        %tmp.696 = getv %tmp.695 :min;
+        lputv %sunsetMin.50 %tmp.696;
+        symbol [ sunsetMin %sunsetMin.50 250 12 21 ];
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 253 8 ]
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_253_8_265_8_if_stmt:
+        symbol [ Time %tmp.698 253 11 15 ];
+        %tmp.698 = getv ? :Time;
+        symbol [ now %tmp.699 253 16 19 ];
+        %tmp.699 = getv function %tmp.698 :now;
+        %tmp.700 = invoke %tmp.698 %tmp.699();
+        symbol [ compare %tmp.701 253 22 29 ];
+        %tmp.701 = getv function %tmp.700 :compare;
+        %tmp.702 = lgetv %sunsetTime.44;
+        symbol [ sunsetTime %tmp.702 253 30 40 ];
+        %tmp.703 = invoke %tmp.700 %tmp.701(%tmp.702);
+        %tmp.704 = 0;
+        %tmp.705 = lte %tmp.703 %tmp.704;
+        bf %tmp.705 @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_253_8_265_8_if_else_false;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_253_8_265_8_if_true:
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_253_47_259_8_start:
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 254 12 ]
+        %tmp.706 = lgetv %dc;
+        symbol [ dc %tmp.706 254 12 14 ];
+        symbol [ setColor %tmp.707 254 15 23 ];
+        %tmp.707 = getv function %tmp.706 :setColor;
+        %tmp.708 = 0xffffff;
+        symbol [ Graphics %tmp.709 254 34 42 ];
+        %tmp.709 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.710 254 43 60 ];
+        %tmp.710 = getv %tmp.709 :COLOR_TRANSPARENT;
+        invoke %tmp.706 %tmp.707(%tmp.708, %tmp.710);
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 255 12 ]
+        %tmp.711 = lgetv %dc;
+        symbol [ dc %tmp.711 255 12 14 ];
+        symbol [ drawText %tmp.712 255 15 23 ];
+        %tmp.712 = getv function %tmp.711 :drawText;
+        %tmp.713 = lgetv %centerX.20;
+        symbol [ centerX %tmp.713 255 24 31 ];
+        %tmp.714 = 1.35;
+        %tmp.715 = mul %tmp.713 %tmp.714;
+        %tmp.716 = lgetv %centerY.21;
+        symbol [ centerY %tmp.716 255 38 45 ];
+        %tmp.717 = 100;
+        %tmp.718 = add %tmp.716 %tmp.717;
+        %tmp.719 = lgetv %smallFont.23;
+        symbol [ smallFont %tmp.719 255 51 60 ];
+        %tmp.720 = lgetv %sunsetHour.49;
+        symbol [ sunsetHour %tmp.720 255 62 72 ];
+        %tmp.721 = ":";
+        %tmp.722 = add %tmp.720 %tmp.721;
+        %tmp.723 = lgetv %sunsetMin.50;
+        symbol [ sunsetMin %tmp.723 255 81 90 ];
+        %tmp.724 = add %tmp.722 %tmp.723;
+        symbol [ Graphics %tmp.725 255 92 100 ];
+        %tmp.725 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_LEFT %tmp.726 255 101 118 ];
+        %tmp.726 = getv %tmp.725 :TEXT_JUSTIFY_LEFT;
+        invoke %tmp.711 %tmp.712(%tmp.715, %tmp.718, %tmp.719, %tmp.724, %tmp.726);
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 258 12 ]
+        %tmp.727 = lgetv %dc;
+        symbol [ dc %tmp.727 258 12 14 ];
+        symbol [ drawText %tmp.728 258 15 23 ];
+        %tmp.728 = getv function %tmp.727 :drawText;
+        %tmp.729 = lgetv %centerX.20;
+        symbol [ centerX %tmp.729 258 24 31 ];
+        %tmp.730 = 1.35;
+        %tmp.731 = mul %tmp.729 %tmp.730;
+        %tmp.732 = 3;
+        %tmp.733 = sub %tmp.731 %tmp.732;
+        %tmp.734 = lgetv %centerY.21;
+        symbol [ centerY %tmp.734 258 40 47 ];
+        %tmp.735 = 100;
+        %tmp.736 = add %tmp.734 %tmp.735;
+        %tmp.737 = lgetv %iconsFont.22;
+        symbol [ iconsFont %tmp.737 258 53 62 ];
+        %tmp.738 = "(";
+        symbol [ Graphics %tmp.739 258 69 77 ];
+        %tmp.739 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_RIGHT %tmp.740 258 78 96 ];
+        %tmp.740 = getv %tmp.739 :TEXT_JUSTIFY_RIGHT;
+        invoke %tmp.727 %tmp.728(%tmp.733, %tmp.736, %tmp.737, %tmp.738, %tmp.740);
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_253_47_259_8_stop:
+        goto @C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_253_8_265_8_if_end;
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_253_8_265_8_if_else_false:
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_259_15_265_8_start:
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 260 12 ]
+        %tmp.741 = lgetv %dc;
+        symbol [ dc %tmp.741 260 12 14 ];
+        symbol [ setColor %tmp.742 260 15 23 ];
+        %tmp.742 = getv function %tmp.741 :setColor;
+        %tmp.743 = 0xffffff;
+        symbol [ Graphics %tmp.744 260 34 42 ];
+        %tmp.744 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.745 260 43 60 ];
+        %tmp.745 = getv %tmp.744 :COLOR_TRANSPARENT;
+        invoke %tmp.741 %tmp.742(%tmp.743, %tmp.745);
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 261 12 ]
+        %tmp.746 = lgetv %dc;
+        symbol [ dc %tmp.746 261 12 14 ];
+        symbol [ drawText %tmp.747 261 15 23 ];
+        %tmp.747 = getv function %tmp.746 :drawText;
+        %tmp.748 = lgetv %centerX.20;
+        symbol [ centerX %tmp.748 261 24 31 ];
+        %tmp.749 = 1.35;
+        %tmp.750 = mul %tmp.748 %tmp.749;
+        %tmp.751 = lgetv %centerY.21;
+        symbol [ centerY %tmp.751 261 38 45 ];
+        %tmp.752 = 100;
+        %tmp.753 = add %tmp.751 %tmp.752;
+        %tmp.754 = lgetv %smallFont.23;
+        symbol [ smallFont %tmp.754 261 51 60 ];
+        %tmp.755 = lgetv %sunriseHour.47;
+        symbol [ sunriseHour %tmp.755 261 62 73 ];
+        %tmp.756 = ":";
+        %tmp.757 = add %tmp.755 %tmp.756;
+        %tmp.758 = lgetv %sunriseMin.48;
+        symbol [ sunriseMin %tmp.758 261 82 92 ];
+        %tmp.759 = add %tmp.757 %tmp.758;
+        symbol [ Graphics %tmp.760 261 94 102 ];
+        %tmp.760 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_LEFT %tmp.761 261 103 120 ];
+        %tmp.761 = getv %tmp.760 :TEXT_JUSTIFY_LEFT;
+        invoke %tmp.746 %tmp.747(%tmp.750, %tmp.753, %tmp.754, %tmp.759, %tmp.761);
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 264 12 ]
+        %tmp.762 = lgetv %dc;
+        symbol [ dc %tmp.762 264 12 14 ];
+        symbol [ drawText %tmp.763 264 15 23 ];
+        %tmp.763 = getv function %tmp.762 :drawText;
+        %tmp.764 = lgetv %centerX.20;
+        symbol [ centerX %tmp.764 264 24 31 ];
+        %tmp.765 = 1.35;
+        %tmp.766 = mul %tmp.764 %tmp.765;
+        %tmp.767 = 3;
+        %tmp.768 = sub %tmp.766 %tmp.767;
+        %tmp.769 = lgetv %centerY.21;
+        symbol [ centerY %tmp.769 264 40 47 ];
+        %tmp.770 = 100;
+        %tmp.771 = add %tmp.769 %tmp.770;
+        %tmp.772 = lgetv %iconsFont.22;
+        symbol [ iconsFont %tmp.772 264 53 62 ];
+        %tmp.773 = "&";
+        symbol [ Graphics %tmp.774 264 69 77 ];
+        %tmp.774 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.775 264 78 97 ];
+        %tmp.775 = getv %tmp.774 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.762 %tmp.763(%tmp.768, %tmp.771, %tmp.772, %tmp.773, %tmp.775);
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_259_15_265_8_stop:
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_253_8_265_8_if_end:
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 268 8 ]
+        symbol [ System %tmp.776 268 8 14 ];
+        %tmp.776 = getm $.Toybox.System;
+        symbol [ println %tmp.777 268 15 22 ];
+        %tmp.777 = getv function %tmp.776 :println;
+        %tmp.778 = lgetv %currentLocation.42;
+        symbol [ currentLocation %tmp.778 268 23 38 ];
+        symbol [ toDegrees %tmp.779 268 39 48 ];
+        %tmp.779 = getv function %tmp.778 :toDegrees;
+        %tmp.780 = invoke %tmp.778 %tmp.779();
+        invoke %tmp.776 %tmp.777(%tmp.780);
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 269 8 ]
+        symbol [ System %tmp.781 269 8 14 ];
+        %tmp.781 = getm $.Toybox.System;
+        symbol [ println %tmp.782 269 15 22 ];
+        %tmp.782 = getv function %tmp.781 :println;
+        %tmp.783 = "Sunset Time: ";
+        %tmp.784 = lgetv %sunsetHour.49;
+        symbol [ sunsetHour %tmp.784 269 40 50 ];
+        %tmp.785 = add %tmp.783 %tmp.784;
+        %tmp.786 = ":";
+        %tmp.787 = add %tmp.785 %tmp.786;
+        %tmp.788 = lgetv %sunsetMin.50;
+        symbol [ sunsetMin %tmp.788 269 59 68 ];
+        %tmp.789 = add %tmp.787 %tmp.788;
+        invoke %tmp.781 %tmp.782(%tmp.789);
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 270 8 ]
+        symbol [ System %tmp.790 270 8 14 ];
+        %tmp.790 = getm $.Toybox.System;
+        symbol [ println %tmp.791 270 15 22 ];
+        %tmp.791 = getv function %tmp.790 :println;
+        %tmp.792 = "Sunrise Time: ";
+        %tmp.793 = lgetv %sunriseHour.47;
+        symbol [ sunriseHour %tmp.793 270 42 53 ];
+        %tmp.794 = add %tmp.792 %tmp.793;
+        %tmp.795 = ":";
+        %tmp.796 = add %tmp.794 %tmp.795;
+        %tmp.797 = lgetv %sunriseMin.48;
+        symbol [ sunriseMin %tmp.797 270 62 72 ];
+        %tmp.798 = add %tmp.796 %tmp.797;
+        invoke %tmp.790 %tmp.791(%tmp.798);
+[ "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc" 271 8 ]
+        symbol [ System %tmp.799 271 8 14 ];
+        %tmp.799 = getm $.Toybox.System;
+        symbol [ println %tmp.800 271 15 22 ];
+        %tmp.800 = getv function %tmp.799 :println;
+        %tmp.801 = lgetv %sunsetTime.44;
+        symbol [ sunsetTime %tmp.801 271 23 33 ];
+        invoke %tmp.799 %tmp.800(%tmp.801);
+C__Users_mzube_OneDrive_testProject_source_testProjectView_mc_33_40_273_4_stop:
+    }
+    [ @file = "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc"; @line = 280; @symbol_functiondef = [onHide,280,13,19]; ]
+    function onHide() as Void {
+    }
+    [ @file = "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc"; @line = 284; @symbol_functiondef = [onExitSleep,284,13,24]; ]
+    function onExitSleep() as Void {
+    }
+    [ @file = "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc"; @line = 288; @symbol_functiondef = [onEnterSleep,288,13,25]; ]
+    function onEnterSleep() as Void {
+    }
+}
+[ @file = "C:\Users\mzube\OneDrive\testProject\source\testProjectView.mc"; @line = 1; ]
+<init> {
+}

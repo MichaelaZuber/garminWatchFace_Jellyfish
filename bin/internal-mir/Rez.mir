@@ -1,0 +1,1574 @@
+[ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Lang,1,14,18]; ]
+import Toybox.Lang;
+[ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 2; @symbol_usingdef<0> = [Toybox,2,6,12]; @symbol_usingdef<1> = [WatchUi,2,13,20]; ]
+using Toybox.WatchUi;
+[ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 3; @symbol_usingdef<0> = [Toybox,3,6,12]; @symbol_usingdef<1> = [WatchUi,3,13,20]; @symbol_usingAlias = [Ui,3,24,26]; ]
+using Toybox.WatchUi as :Ui;
+[ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 4; @symbol_usingdef<0> = [Toybox,4,6,12]; @symbol_usingdef<1> = [Graphics,4,13,21]; ]
+using Toybox.Graphics;
+[ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 5; @symbol_usingdef<0> = [Toybox,5,6,12]; @symbol_usingdef<1> = [Graphics,5,13,21]; @symbol_usingAlias = [Gfx,5,25,28]; ]
+using Toybox.Graphics as :Gfx;
+[ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 7; @symbol_moduledef = [Rez,7,7,10]; ]
+module Rez {
+    [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 7; ]
+    <init> {
+    }
+    [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 8; @symbol_moduledef = [Drawables,8,11,20]; ]
+    module Drawables {
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 8; ]
+        <init> {
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 9; @position = 27; initialized = true; @symbol_vardef = [BackgroundIcon,9,27,41]; @symbol_type<0> = [ResourceId,9,45,55]; ]
+        var BackgroundIcon as ResourceId;
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 10; @position = 27; initialized = true; @symbol_vardef = [StepsIcon,10,27,36]; @symbol_type<0> = [ResourceId,10,40,50]; ]
+        var StepsIcon as ResourceId;
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 11; @position = 27; initialized = true; @symbol_vardef = [LauncherIcon,11,27,39]; @symbol_type<0> = [ResourceId,11,43,53]; ]
+        var LauncherIcon as ResourceId;
+    }
+    [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 14; @symbol_moduledef = [Fonts,14,11,16]; ]
+    module Fonts {
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 14; ]
+        <init> {
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 15; @position = 27; initialized = true; @symbol_vardef = [IconFont,15,27,35]; @symbol_type<0> = [ResourceId,15,39,49]; ]
+        var IconFont as ResourceId;
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 16; @position = 27; initialized = true; @symbol_vardef = [SmallFont,16,27,36]; @symbol_type<0> = [ResourceId,16,40,50]; ]
+        var SmallFont as ResourceId;
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 17; @position = 27; initialized = true; @symbol_vardef = [MedFont,17,27,34]; @symbol_type<0> = [ResourceId,17,38,48]; ]
+        var MedFont as ResourceId;
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 18; @position = 27; initialized = true; @symbol_vardef = [LargeFont,18,27,36]; @symbol_type<0> = [ResourceId,18,40,50]; ]
+        var LargeFont as ResourceId;
+    }
+    [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 21; @symbol_moduledef = [Strings,21,11,18]; ]
+    module Strings {
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 21; ]
+        <init> {
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 22; @position = 27; initialized = true; @symbol_vardef = [ColorLightGray,22,27,41]; @symbol_type<0> = [ResourceId,22,45,55]; ]
+        var ColorLightGray as ResourceId;
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 23; @position = 27; initialized = true; @symbol_vardef = [ColorBlue,23,27,36]; @symbol_type<0> = [ResourceId,23,40,50]; ]
+        var ColorBlue as ResourceId;
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 24; @position = 27; initialized = true; @symbol_vardef = [ColorRed,24,27,35]; @symbol_type<0> = [ResourceId,24,39,49]; ]
+        var ColorRed as ResourceId;
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 25; @position = 27; initialized = true; @symbol_vardef = [ForegroundColorTitle,25,27,47]; @symbol_type<0> = [ResourceId,25,51,61]; ]
+        var ForegroundColorTitle as ResourceId;
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 26; @position = 27; initialized = true; @symbol_vardef = [BackgroundColorTitle,26,27,47]; @symbol_type<0> = [ResourceId,26,51,61]; ]
+        var BackgroundColorTitle as ResourceId;
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 27; @position = 27; initialized = true; @symbol_vardef = [ColorDarkGray,27,27,40]; @symbol_type<0> = [ResourceId,27,44,54]; ]
+        var ColorDarkGray as ResourceId;
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 28; @position = 27; initialized = true; @symbol_vardef = [MilitaryFormatTitle,28,27,46]; @symbol_type<0> = [ResourceId,28,50,60]; ]
+        var MilitaryFormatTitle as ResourceId;
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 29; @position = 27; initialized = true; @symbol_vardef = [ColorBlack,29,27,37]; @symbol_type<0> = [ResourceId,29,41,51]; ]
+        var ColorBlack as ResourceId;
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 30; @position = 27; initialized = true; @symbol_vardef = [ColorWhite,30,27,37]; @symbol_type<0> = [ResourceId,30,41,51]; ]
+        var ColorWhite as ResourceId;
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 31; @position = 27; initialized = true; @symbol_vardef = [AppName,31,27,34]; @symbol_type<0> = [ResourceId,31,38,48]; ]
+        var AppName as ResourceId;
+    }
+    [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 34; @symbol_moduledef = [Styles,34,11,17]; ]
+    module Styles {
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 34; ]
+        <init> {
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 35; @symbol_moduledef = [prompt_font_enhanced_readability__body_with_title,35,15,64]; ]
+        module prompt_font_enhanced_readability__body_with_title {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 35; ]
+            <init> {
+[ "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen" 36 18 ]
+                symbol [ Graphics %tmp.1 36 34 42 ];
+                %tmp.1 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.2 36 43 62 ];
+                %tmp.2 = getv %tmp.1 :TEXT_JUSTIFY_CENTER;
+                symbol [ Graphics %tmp.3 36 63 71 ];
+                %tmp.3 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_VCENTER %tmp.4 36 72 92 ];
+                %tmp.4 = getv %tmp.3 :TEXT_JUSTIFY_VCENTER;
+                %tmp.5 = bitor %tmp.2 %tmp.4;
+                putv self :justification %tmp.5;
+[ "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen" 37 18 ]
+                symbol [ Graphics %tmp.6 37 25 33 ];
+                %tmp.6 = getm $.Toybox.Graphics;
+                symbol [ FONT_SMALL %tmp.7 37 34 44 ];
+                %tmp.7 = getv %tmp.6 :FONT_SMALL;
+                putv self :font %tmp.7;
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 36; @position = 18; @symbol_constdef = [justification,36,18,31]; ]
+            const justification;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 37; @position = 18; @symbol_constdef = [font,37,18,22]; ]
+            const font;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 40; @symbol_moduledef = [system_size__menu_header,40,15,39]; ]
+        module system_size__menu_header {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 40; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 41; @position = 18; @symbol_constdef = [width,41,18,23]; @symbol_type<0> = [Number,41,27,33]; ]
+            const width as Number = 390;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 42; @position = 18; @symbol_constdef = [height,42,18,24]; @symbol_type<0> = [Number,42,28,34]; ]
+            const height as Number = 121;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 45; @symbol_moduledef = [system_loc__hint_button_left_bottom,45,15,50]; ]
+        module system_loc__hint_button_left_bottom {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 45; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 46; @position = 18; @symbol_constdef = [x,46,18,19]; @symbol_type<0> = [Number,46,23,29]; ]
+            const x as Number = 12;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 47; @position = 18; @symbol_constdef = [y,47,18,19]; @symbol_type<0> = [Number,47,23,29]; ]
+            const y as Number = 252;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 50; @symbol_moduledef = [prompt_font_enhanced_readability__body_no_title,50,15,62]; ]
+        module prompt_font_enhanced_readability__body_no_title {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 50; ]
+            <init> {
+[ "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen" 51 18 ]
+                symbol [ Graphics %tmp.8 51 34 42 ];
+                %tmp.8 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.9 51 43 62 ];
+                %tmp.9 = getv %tmp.8 :TEXT_JUSTIFY_CENTER;
+                symbol [ Graphics %tmp.10 51 63 71 ];
+                %tmp.10 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_VCENTER %tmp.11 51 72 92 ];
+                %tmp.11 = getv %tmp.10 :TEXT_JUSTIFY_VCENTER;
+                %tmp.12 = bitor %tmp.9 %tmp.11;
+                putv self :justification %tmp.12;
+[ "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen" 52 18 ]
+                symbol [ Graphics %tmp.13 52 25 33 ];
+                %tmp.13 = getm $.Toybox.Graphics;
+                symbol [ FONT_SMALL %tmp.14 52 34 44 ];
+                %tmp.14 = getv %tmp.13 :FONT_SMALL;
+                putv self :font %tmp.14;
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 51; @position = 18; @symbol_constdef = [justification,51,18,31]; ]
+            const justification;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 52; @position = 18; @symbol_constdef = [font,52,18,22]; ]
+            const font;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 55; @symbol_moduledef = [prompt_loc__body_no_title,55,15,40]; ]
+        module prompt_loc__body_no_title {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 55; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 56; @position = 18; @symbol_constdef = [x,56,18,19]; @symbol_type<0> = [Number,56,23,29]; ]
+            const x as Number = 65;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 57; @position = 18; @symbol_constdef = [y,57,18,19]; @symbol_type<0> = [Number,57,23,29]; ]
+            const y as Number = 60;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 60; @symbol_moduledef = [system_icon_dark__about,60,15,38]; ]
+        module system_icon_dark__about {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 60; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 61; @position = 18; @symbol_constdef = [filename,61,18,26]; @symbol_type<0> = [String,61,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_dark__about.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 62; @position = 18; @symbol_constdef = [compress,62,18,26]; @symbol_type<0> = [String,62,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 63; @position = 18; @symbol_constdef = [dithering,63,18,27]; @symbol_type<0> = [String,63,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 64; @position = 18; @symbol_constdef = [automaticPalette,64,18,34]; @symbol_type<0> = [String,64,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 67; @symbol_moduledef = [system_icon_light__question,67,15,42]; ]
+        module system_icon_light__question {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 67; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 68; @position = 18; @symbol_constdef = [filename,68,18,26]; @symbol_type<0> = [String,68,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_dark__question.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 69; @position = 18; @symbol_constdef = [compress,69,18,26]; @symbol_type<0> = [String,69,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 70; @position = 18; @symbol_constdef = [dithering,70,18,27]; @symbol_type<0> = [String,70,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 71; @position = 18; @symbol_constdef = [automaticPalette,71,18,34]; @symbol_type<0> = [String,71,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 74; @symbol_moduledef = [system_loc__hint_button_left_top,74,15,47]; ]
+        module system_loc__hint_button_left_top {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 74; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 75; @position = 18; @symbol_constdef = [exclude,75,18,25]; @symbol_type<0> = [Boolean,75,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 78; @symbol_moduledef = [prompt_font__title,78,15,33]; ]
+        module prompt_font__title {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 78; ]
+            <init> {
+[ "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen" 79 18 ]
+                symbol [ Graphics %tmp.15 79 34 42 ];
+                %tmp.15 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.16 79 43 62 ];
+                %tmp.16 = getv %tmp.15 :TEXT_JUSTIFY_CENTER;
+                symbol [ Graphics %tmp.17 79 63 71 ];
+                %tmp.17 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_VCENTER %tmp.18 79 72 92 ];
+                %tmp.18 = getv %tmp.17 :TEXT_JUSTIFY_VCENTER;
+                %tmp.19 = bitor %tmp.16 %tmp.18;
+                putv self :justification %tmp.19;
+[ "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen" 80 18 ]
+                symbol [ Graphics %tmp.20 80 25 33 ];
+                %tmp.20 = getm $.Toybox.Graphics;
+                symbol [ FONT_TINY %tmp.21 80 34 43 ];
+                %tmp.21 = getv %tmp.20 :FONT_TINY;
+                putv self :font %tmp.21;
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 79; @position = 18; @symbol_constdef = [justification,79,18,31]; ]
+            const justification;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 80; @position = 18; @symbol_constdef = [font,80,18,22]; ]
+            const font;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 83; @symbol_moduledef = [system_icon_dark__discard,83,15,40]; ]
+        module system_icon_dark__discard {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 83; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 84; @position = 18; @symbol_constdef = [filename,84,18,26]; @symbol_type<0> = [String,84,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_dark__discard.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 85; @position = 18; @symbol_constdef = [compress,85,18,26]; @symbol_type<0> = [String,85,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 86; @position = 18; @symbol_constdef = [dithering,86,18,27]; @symbol_type<0> = [String,86,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 87; @position = 18; @symbol_constdef = [automaticPalette,87,18,34]; @symbol_type<0> = [String,87,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 90; @symbol_moduledef = [system_size__menu_item,90,15,37]; ]
+        module system_size__menu_item {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 90; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 91; @position = 18; @symbol_constdef = [width,91,18,23]; @symbol_type<0> = [Number,91,27,33]; ]
+            const width as Number = 390;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 92; @position = 18; @symbol_constdef = [height,92,18,24]; @symbol_type<0> = [Number,92,28,34]; ]
+            const height as Number = 93;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 95; @symbol_moduledef = [system_color_dark__text,95,15,38]; ]
+        module system_color_dark__text {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 95; ]
+            <init> {
+[ "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen" 97 18 ]
+                symbol [ Graphics %tmp.22 97 31 39 ];
+                %tmp.22 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.23 97 40 57 ];
+                %tmp.23 = getv %tmp.22 :COLOR_TRANSPARENT;
+                putv self :background %tmp.23;
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 96; @position = 18; @symbol_constdef = [color,96,18,23]; @symbol_type<0> = [Number,96,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 97; @position = 18; @symbol_constdef = [background,97,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 100; @symbol_moduledef = [system_icon_destructive__discard,100,15,47]; ]
+        module system_icon_destructive__discard {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 100; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 101; @position = 18; @symbol_constdef = [filename,101,18,26]; @symbol_type<0> = [String,101,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_destructive__discard.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 102; @position = 18; @symbol_constdef = [dithering,102,18,27]; @symbol_type<0> = [String,102,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 105; @symbol_moduledef = [system_icon_dark__hint_action_menu,105,15,49]; ]
+        module system_icon_dark__hint_action_menu {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 105; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 106; @position = 18; @symbol_constdef = [filename,106,18,26]; @symbol_type<0> = [String,106,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_dark__hint_button_right_top.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 107; @position = 18; @symbol_constdef = [dithering,107,18,27]; @symbol_type<0> = [String,107,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 110; @symbol_moduledef = [prompt_size__title,110,15,33]; ]
+        module prompt_size__title {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 110; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 111; @position = 18; @symbol_constdef = [width,111,18,23]; @symbol_type<0> = [Number,111,27,33]; ]
+            const width as Number = 248;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 112; @position = 18; @symbol_constdef = [height,112,18,24]; @symbol_type<0> = [Number,112,28,34]; ]
+            const height as Number = 83;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 115; @symbol_moduledef = [confirmation_font__body,115,15,38]; ]
+        module confirmation_font__body {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 115; ]
+            <init> {
+[ "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen" 116 18 ]
+                symbol [ Graphics %tmp.24 116 34 42 ];
+                %tmp.24 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.25 116 43 62 ];
+                %tmp.25 = getv %tmp.24 :TEXT_JUSTIFY_CENTER;
+                symbol [ Graphics %tmp.26 116 63 71 ];
+                %tmp.26 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_VCENTER %tmp.27 116 72 92 ];
+                %tmp.27 = getv %tmp.26 :TEXT_JUSTIFY_VCENTER;
+                %tmp.28 = bitor %tmp.25 %tmp.27;
+                putv self :justification %tmp.28;
+[ "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen" 117 18 ]
+                symbol [ Graphics %tmp.29 117 25 33 ];
+                %tmp.29 = getm $.Toybox.Graphics;
+                symbol [ FONT_TINY %tmp.30 117 34 43 ];
+                %tmp.30 = getv %tmp.29 :FONT_TINY;
+                putv self :font %tmp.30;
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 116; @position = 18; @symbol_constdef = [justification,116,18,31]; ]
+            const justification;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 117; @position = 18; @symbol_constdef = [font,117,18,22]; ]
+            const font;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 120; @symbol_moduledef = [system_color_dark__background,120,15,44]; ]
+        module system_color_dark__background {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 120; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 121; @position = 18; @symbol_constdef = [color,121,18,23]; @symbol_type<0> = [Number,121,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 122; @position = 18; @symbol_constdef = [background,122,18,28]; @symbol_type<0> = [Number,122,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 125; @symbol_moduledef = [system_icon_destructive__hint_button_left_top,125,15,60]; ]
+        module system_icon_destructive__hint_button_left_top {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 125; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 126; @position = 18; @symbol_constdef = [exclude,126,18,25]; @symbol_type<0> = [Boolean,126,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 129; @symbol_moduledef = [system_size__launch_icon,129,15,39]; ]
+        module system_size__launch_icon {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 129; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 130; @position = 18; @symbol_constdef = [scaleX,130,18,24]; @symbol_type<0> = [Number,130,28,34]; ]
+            const scaleX as Number = 54;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 131; @position = 18; @symbol_constdef = [scaleY,131,18,24]; @symbol_type<0> = [Number,131,28,34]; ]
+            const scaleY as Number = 54;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 132; @position = 18; @symbol_constdef = [scaleRelativeTo,132,18,33]; @symbol_type<0> = [String,132,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 135; @symbol_moduledef = [confirmation_input__confirm,135,15,42]; ]
+        module confirmation_input__confirm {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 135; ]
+            <init> {
+[ "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen" 136 18 ]
+                symbol [ WatchUi %tmp.31 136 27 34 ];
+                %tmp.31 = getm $.Toybox.WatchUi;
+                symbol [ KEY_ENTER %tmp.32 136 35 44 ];
+                %tmp.32 = getv %tmp.31 :KEY_ENTER;
+                putv self :button %tmp.32;
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 136; @position = 18; @symbol_constdef = [button,136,18,24]; ]
+            const button;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 139; @symbol_moduledef = [prompt_font__body_with_title,139,15,43]; ]
+        module prompt_font__body_with_title {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 139; ]
+            <init> {
+[ "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen" 140 18 ]
+                symbol [ Graphics %tmp.33 140 34 42 ];
+                %tmp.33 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.34 140 43 62 ];
+                %tmp.34 = getv %tmp.33 :TEXT_JUSTIFY_CENTER;
+                putv self :justification %tmp.34;
+[ "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen" 141 18 ]
+                symbol [ Graphics %tmp.35 141 25 33 ];
+                %tmp.35 = getm $.Toybox.Graphics;
+                symbol [ FONT_XTINY %tmp.36 141 34 44 ];
+                %tmp.36 = getv %tmp.35 :FONT_XTINY;
+                putv self :font %tmp.36;
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 140; @position = 18; @symbol_constdef = [justification,140,18,31]; ]
+            const justification;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 141; @position = 18; @symbol_constdef = [font,141,18,22]; ]
+            const font;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 144; @symbol_moduledef = [confirmation_loc__body,144,15,37]; ]
+        module confirmation_loc__body {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 144; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 145; @position = 18; @symbol_constdef = [x,145,18,19]; @symbol_type<0> = [Number,145,23,29]; ]
+            const x as Number = 61;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 146; @position = 18; @symbol_constdef = [y,146,18,19]; @symbol_type<0> = [Number,146,23,29]; ]
+            const y as Number = 89;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 149; @symbol_moduledef = [system_icon_destructive__hint_button_left_bottom,149,15,63]; ]
+        module system_icon_destructive__hint_button_left_bottom {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 149; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 150; @position = 18; @symbol_constdef = [filename,150,18,26]; @symbol_type<0> = [String,150,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_destructive__hint_button_left_bottom.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 151; @position = 18; @symbol_constdef = [dithering,151,18,27]; @symbol_type<0> = [String,151,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 154; @symbol_moduledef = [prompt_color_dark__background,154,15,44]; ]
+        module prompt_color_dark__background {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 154; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 155; @position = 18; @symbol_constdef = [color,155,18,23]; @symbol_type<0> = [Number,155,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 156; @position = 18; @symbol_constdef = [background,156,18,28]; @symbol_type<0> = [Number,156,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 159; @symbol_moduledef = [system_icon_destructive__hint_action_menu,159,15,56]; ]
+        module system_icon_destructive__hint_action_menu {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 159; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 160; @position = 18; @symbol_constdef = [filename,160,18,26]; @symbol_type<0> = [String,160,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_destructive__hint_button_right_top.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 161; @position = 18; @symbol_constdef = [dithering,161,18,27]; @symbol_type<0> = [String,161,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 164; @symbol_moduledef = [system_loc__hint_action_menu,164,15,43]; ]
+        module system_loc__hint_action_menu {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 164; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 165; @position = 18; @symbol_constdef = [x,165,18,19]; @symbol_type<0> = [Number,165,23,29]; ]
+            const x as Number = 323;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 166; @position = 18; @symbol_constdef = [y,166,18,19]; @symbol_type<0> = [Number,166,23,29]; ]
+            const y as Number = 73;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 169; @symbol_moduledef = [confirmation_icon__hint_confirm,169,15,46]; ]
+        module confirmation_icon__hint_confirm {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 169; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 170; @position = 18; @symbol_constdef = [filename,170,18,26]; @symbol_type<0> = [String,170,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\confirmation_icon__hint_completion.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 171; @position = 18; @symbol_constdef = [dithering,171,18,27]; @symbol_type<0> = [String,171,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 174; @symbol_moduledef = [system_loc__hint_button_left_middle,174,15,50]; ]
+        module system_loc__hint_button_left_middle {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 174; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 175; @position = 18; @symbol_constdef = [x,175,18,19]; @symbol_type<0> = [Number,175,23,29]; ]
+            const x as Number = 2;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 176; @position = 18; @symbol_constdef = [y,176,18,19]; @symbol_type<0> = [Number,176,23,29]; ]
+            const y as Number = 157;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 179; @symbol_moduledef = [prompt_size__body_no_title,179,15,41]; ]
+        module prompt_size__body_no_title {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 179; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 180; @position = 18; @symbol_constdef = [width,180,18,23]; @symbol_type<0> = [Number,180,27,33]; ]
+            const width as Number = 260;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 181; @position = 18; @symbol_constdef = [height,181,18,24]; @symbol_type<0> = [Number,181,28,34]; ]
+            const height as Number = 270;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 184; @symbol_moduledef = [system_icon_light__hint_button_left_top,184,15,54]; ]
+        module system_icon_light__hint_button_left_top {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 184; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 185; @position = 18; @symbol_constdef = [exclude,185,18,25]; @symbol_type<0> = [Boolean,185,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 188; @symbol_moduledef = [prompt_color_light__background,188,15,45]; ]
+        module prompt_color_light__background {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 188; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 189; @position = 18; @symbol_constdef = [color,189,18,23]; @symbol_type<0> = [Number,189,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 190; @position = 18; @symbol_constdef = [background,190,18,28]; @symbol_type<0> = [Number,190,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 193; @symbol_moduledef = [confirmation_input__delete,193,15,41]; ]
+        module confirmation_input__delete {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 193; ]
+            <init> {
+[ "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen" 194 18 ]
+                symbol [ WatchUi %tmp.37 194 27 34 ];
+                %tmp.37 = getm $.Toybox.WatchUi;
+                symbol [ KEY_DOWN %tmp.38 194 35 43 ];
+                %tmp.38 = getv %tmp.37 :KEY_DOWN;
+                putv self :button %tmp.38;
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 194; @position = 18; @symbol_constdef = [button,194,18,24]; ]
+            const button;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 197; @symbol_moduledef = [system_icon_dark__hint_button_left_top,197,15,53]; ]
+        module system_icon_dark__hint_button_left_top {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 197; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 198; @position = 18; @symbol_constdef = [exclude,198,18,25]; @symbol_type<0> = [Boolean,198,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 201; @symbol_moduledef = [system_input__action_menu,201,15,40]; ]
+        module system_input__action_menu {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 201; ]
+            <init> {
+[ "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen" 202 18 ]
+                symbol [ WatchUi %tmp.39 202 27 34 ];
+                %tmp.39 = getm $.Toybox.WatchUi;
+                symbol [ KEY_ENTER %tmp.40 202 35 44 ];
+                %tmp.40 = getv %tmp.39 :KEY_ENTER;
+                putv self :button %tmp.40;
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 202; @position = 18; @symbol_constdef = [button,202,18,24]; ]
+            const button;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 205; @symbol_moduledef = [system_icon_light__save,205,15,38]; ]
+        module system_icon_light__save {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 205; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 206; @position = 18; @symbol_constdef = [filename,206,18,26]; @symbol_type<0> = [String,206,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_dark__save.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 207; @position = 18; @symbol_constdef = [compress,207,18,26]; @symbol_type<0> = [String,207,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 208; @position = 18; @symbol_constdef = [dithering,208,18,27]; @symbol_type<0> = [String,208,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 209; @position = 18; @symbol_constdef = [automaticPalette,209,18,34]; @symbol_type<0> = [String,209,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 212; @symbol_moduledef = [prompt_color_light__body,212,15,39]; ]
+        module prompt_color_light__body {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 212; ]
+            <init> {
+[ "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen" 214 18 ]
+                symbol [ Graphics %tmp.41 214 31 39 ];
+                %tmp.41 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.42 214 40 57 ];
+                %tmp.42 = getv %tmp.41 :COLOR_TRANSPARENT;
+                putv self :background %tmp.42;
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 213; @position = 18; @symbol_constdef = [color,213,18,23]; @symbol_type<0> = [Number,213,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 214; @position = 18; @symbol_constdef = [background,214,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 217; @symbol_moduledef = [system_loc__subwindow,217,15,36]; ]
+        module system_loc__subwindow {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 217; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 218; @position = 18; @symbol_constdef = [exclude,218,18,25]; @symbol_type<0> = [Boolean,218,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 221; @symbol_moduledef = [system_icon_light__warning,221,15,41]; ]
+        module system_icon_light__warning {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 221; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 222; @position = 18; @symbol_constdef = [filename,222,18,26]; @symbol_type<0> = [String,222,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_dark__warning.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 223; @position = 18; @symbol_constdef = [compress,223,18,26]; @symbol_type<0> = [String,223,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 224; @position = 18; @symbol_constdef = [dithering,224,18,27]; @symbol_type<0> = [String,224,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 225; @position = 18; @symbol_constdef = [automaticPalette,225,18,34]; @symbol_type<0> = [String,225,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 228; @symbol_moduledef = [confirmation_color_light__body,228,15,45]; ]
+        module confirmation_color_light__body {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 228; ]
+            <init> {
+[ "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen" 230 18 ]
+                symbol [ Graphics %tmp.43 230 31 39 ];
+                %tmp.43 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.44 230 40 57 ];
+                %tmp.44 = getv %tmp.43 :COLOR_TRANSPARENT;
+                putv self :background %tmp.44;
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 229; @position = 18; @symbol_constdef = [color,229,18,23]; @symbol_type<0> = [Number,229,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 230; @position = 18; @symbol_constdef = [background,230,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 233; @symbol_moduledef = [confirmation_icon_light__hint_keep,233,15,49]; ]
+        module confirmation_icon_light__hint_keep {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 233; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 234; @position = 18; @symbol_constdef = [filename,234,18,26]; @symbol_type<0> = [String,234,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\confirmation_icon__hint_keep.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 235; @position = 18; @symbol_constdef = [dithering,235,18,27]; @symbol_type<0> = [String,235,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 238; @symbol_moduledef = [activity_color_light__background,238,15,47]; ]
+        module activity_color_light__background {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 238; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 239; @position = 18; @symbol_constdef = [color,239,18,23]; @symbol_type<0> = [Number,239,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 240; @position = 18; @symbol_constdef = [background,240,18,28]; @symbol_type<0> = [Number,240,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 243; @symbol_moduledef = [system_icon_positive__hint_button_right_top,243,15,58]; ]
+        module system_icon_positive__hint_button_right_top {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 243; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 244; @position = 18; @symbol_constdef = [filename,244,18,26]; @symbol_type<0> = [String,244,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_positive__hint_button_right_top.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 245; @position = 18; @symbol_constdef = [dithering,245,18,27]; @symbol_type<0> = [String,245,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 248; @symbol_moduledef = [system_size__screen,248,15,34]; ]
+        module system_size__screen {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 248; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 249; @position = 18; @symbol_constdef = [width,249,18,23]; @symbol_type<0> = [Number,249,27,33]; ]
+            const width as Number = 390;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 250; @position = 18; @symbol_constdef = [height,250,18,24]; @symbol_type<0> = [Number,250,28,34]; ]
+            const height as Number = 390;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 253; @symbol_moduledef = [system_icon_destructive__hint_button_right_bottom,253,15,64]; ]
+        module system_icon_destructive__hint_button_right_bottom {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 253; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 254; @position = 18; @symbol_constdef = [filename,254,18,26]; @symbol_type<0> = [String,254,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_destructive__hint_button_right_bottom.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 255; @position = 18; @symbol_constdef = [dithering,255,18,27]; @symbol_type<0> = [String,255,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 258; @symbol_moduledef = [system_color_light__background,258,15,45]; ]
+        module system_color_light__background {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 258; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 259; @position = 18; @symbol_constdef = [color,259,18,23]; @symbol_type<0> = [Number,259,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 260; @position = 18; @symbol_constdef = [background,260,18,28]; @symbol_type<0> = [Number,260,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 263; @symbol_moduledef = [system_icon_destructive__hint_button_right_top,263,15,61]; ]
+        module system_icon_destructive__hint_button_right_top {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 263; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 264; @position = 18; @symbol_constdef = [filename,264,18,26]; @symbol_type<0> = [String,264,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_destructive__hint_button_right_top.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 265; @position = 18; @symbol_constdef = [dithering,265,18,27]; @symbol_type<0> = [String,265,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 268; @symbol_moduledef = [confirmation_loc__hint_confirm,268,15,45]; ]
+        module confirmation_loc__hint_confirm {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 268; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 269; @position = 18; @symbol_constdef = [x,269,18,19]; @symbol_type<0> = [Number,269,23,29]; ]
+            const x as Number = 323;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 270; @position = 18; @symbol_constdef = [y,270,18,19]; @symbol_type<0> = [Number,270,23,29]; ]
+            const y as Number = 75;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 273; @symbol_moduledef = [activity_color_dark__text,273,15,40]; ]
+        module activity_color_dark__text {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 273; ]
+            <init> {
+[ "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen" 275 18 ]
+                symbol [ Graphics %tmp.45 275 31 39 ];
+                %tmp.45 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.46 275 40 57 ];
+                %tmp.46 = getv %tmp.45 :COLOR_TRANSPARENT;
+                putv self :background %tmp.46;
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 274; @position = 18; @symbol_constdef = [color,274,18,23]; @symbol_type<0> = [Number,274,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 275; @position = 18; @symbol_constdef = [background,275,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 278; @symbol_moduledef = [confirmation_input__keep,278,15,39]; ]
+        module confirmation_input__keep {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 278; ]
+            <init> {
+[ "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen" 279 18 ]
+                symbol [ WatchUi %tmp.47 279 27 34 ];
+                %tmp.47 = getm $.Toybox.WatchUi;
+                symbol [ KEY_ESC %tmp.48 279 35 42 ];
+                %tmp.48 = getv %tmp.47 :KEY_ESC;
+                putv self :button %tmp.48;
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 279; @position = 18; @symbol_constdef = [button,279,18,24]; ]
+            const button;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 282; @symbol_moduledef = [prompt_loc__body_with_title,282,15,42]; ]
+        module prompt_loc__body_with_title {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 282; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 283; @position = 18; @symbol_constdef = [x,283,18,19]; @symbol_type<0> = [Number,283,23,29]; ]
+            const x as Number = 65;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 284; @position = 18; @symbol_constdef = [y,284,18,19]; @symbol_type<0> = [Number,284,23,29]; ]
+            const y as Number = 133;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 287; @symbol_moduledef = [system_icon_dark__search,287,15,39]; ]
+        module system_icon_dark__search {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 287; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 288; @position = 18; @symbol_constdef = [filename,288,18,26]; @symbol_type<0> = [String,288,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_dark__search.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 289; @position = 18; @symbol_constdef = [compress,289,18,26]; @symbol_type<0> = [String,289,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 290; @position = 18; @symbol_constdef = [dithering,290,18,27]; @symbol_type<0> = [String,290,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 291; @position = 18; @symbol_constdef = [automaticPalette,291,18,34]; @symbol_type<0> = [String,291,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 294; @symbol_moduledef = [activity_color_light__text,294,15,41]; ]
+        module activity_color_light__text {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 294; ]
+            <init> {
+[ "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen" 296 18 ]
+                symbol [ Graphics %tmp.49 296 31 39 ];
+                %tmp.49 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.50 296 40 57 ];
+                %tmp.50 = getv %tmp.49 :COLOR_TRANSPARENT;
+                putv self :background %tmp.50;
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 295; @position = 18; @symbol_constdef = [color,295,18,23]; @symbol_type<0> = [Number,295,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 296; @position = 18; @symbol_constdef = [background,296,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 299; @symbol_moduledef = [confirmation_icon__hint_keep,299,15,43]; ]
+        module confirmation_icon__hint_keep {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 299; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 300; @position = 18; @symbol_constdef = [filename,300,18,26]; @symbol_type<0> = [String,300,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\confirmation_icon__hint_keep.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 301; @position = 18; @symbol_constdef = [dithering,301,18,27]; @symbol_type<0> = [String,301,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 304; @symbol_moduledef = [system_icon_dark__save,304,15,37]; ]
+        module system_icon_dark__save {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 304; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 305; @position = 18; @symbol_constdef = [filename,305,18,26]; @symbol_type<0> = [String,305,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_dark__save.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 306; @position = 18; @symbol_constdef = [compress,306,18,26]; @symbol_type<0> = [String,306,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 307; @position = 18; @symbol_constdef = [dithering,307,18,27]; @symbol_type<0> = [String,307,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 308; @position = 18; @symbol_constdef = [automaticPalette,308,18,34]; @symbol_type<0> = [String,308,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 311; @symbol_moduledef = [system_icon_destructive__hint_button_left_middle,311,15,63]; ]
+        module system_icon_destructive__hint_button_left_middle {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 311; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 312; @position = 18; @symbol_constdef = [filename,312,18,26]; @symbol_type<0> = [String,312,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_destructive__hint_button_left_middle.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 313; @position = 18; @symbol_constdef = [dithering,313,18,27]; @symbol_type<0> = [String,313,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 316; @symbol_moduledef = [system_icon_light__search,316,15,40]; ]
+        module system_icon_light__search {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 316; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 317; @position = 18; @symbol_constdef = [filename,317,18,26]; @symbol_type<0> = [String,317,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_dark__search.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 318; @position = 18; @symbol_constdef = [compress,318,18,26]; @symbol_type<0> = [String,318,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 319; @position = 18; @symbol_constdef = [dithering,319,18,27]; @symbol_type<0> = [String,319,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 320; @position = 18; @symbol_constdef = [automaticPalette,320,18,34]; @symbol_type<0> = [String,320,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 323; @symbol_moduledef = [system_icon_dark__hint_button_left_bottom,323,15,56]; ]
+        module system_icon_dark__hint_button_left_bottom {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 323; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 324; @position = 18; @symbol_constdef = [filename,324,18,26]; @symbol_type<0> = [String,324,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_dark__hint_button_left_bottom.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 325; @position = 18; @symbol_constdef = [dithering,325,18,27]; @symbol_type<0> = [String,325,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 328; @symbol_moduledef = [system_icon_positive__hint_button_left_top,328,15,57]; ]
+        module system_icon_positive__hint_button_left_top {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 328; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 329; @position = 18; @symbol_constdef = [exclude,329,18,25]; @symbol_type<0> = [Boolean,329,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 332; @symbol_moduledef = [system_loc__hint_button_right_bottom,332,15,51]; ]
+        module system_loc__hint_button_right_bottom {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 332; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 333; @position = 18; @symbol_constdef = [x,333,18,19]; @symbol_type<0> = [Number,333,23,29]; ]
+            const x as Number = 318;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 334; @position = 18; @symbol_constdef = [y,334,18,19]; @symbol_type<0> = [Number,334,23,29]; ]
+            const y as Number = 241;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 337; @symbol_moduledef = [confirmation_icon_dark__hint_reject,337,15,50]; ]
+        module confirmation_icon_dark__hint_reject {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 337; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 338; @position = 18; @symbol_constdef = [filename,338,18,26]; @symbol_type<0> = [String,338,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\confirmation_icon__hint_reject.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 339; @position = 18; @symbol_constdef = [dithering,339,18,27]; @symbol_type<0> = [String,339,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 342; @symbol_moduledef = [confirmation_color_dark__body,342,15,44]; ]
+        module confirmation_color_dark__body {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 342; ]
+            <init> {
+[ "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen" 344 18 ]
+                symbol [ Graphics %tmp.51 344 31 39 ];
+                %tmp.51 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.52 344 40 57 ];
+                %tmp.52 = getv %tmp.51 :COLOR_TRANSPARENT;
+                putv self :background %tmp.52;
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 343; @position = 18; @symbol_constdef = [color,343,18,23]; @symbol_type<0> = [Number,343,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 344; @position = 18; @symbol_constdef = [background,344,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 347; @symbol_moduledef = [confirmation_icon_light__hint_confirm,347,15,52]; ]
+        module confirmation_icon_light__hint_confirm {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 347; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 348; @position = 18; @symbol_constdef = [filename,348,18,26]; @symbol_type<0> = [String,348,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\confirmation_icon__hint_completion.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 349; @position = 18; @symbol_constdef = [dithering,349,18,27]; @symbol_type<0> = [String,349,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 352; @symbol_moduledef = [prompt_color_dark__title,352,15,39]; ]
+        module prompt_color_dark__title {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 352; ]
+            <init> {
+[ "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen" 354 18 ]
+                symbol [ Graphics %tmp.53 354 31 39 ];
+                %tmp.53 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.54 354 40 57 ];
+                %tmp.54 = getv %tmp.53 :COLOR_TRANSPARENT;
+                putv self :background %tmp.54;
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 353; @position = 18; @symbol_constdef = [color,353,18,23]; @symbol_type<0> = [Number,353,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 354; @position = 18; @symbol_constdef = [background,354,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 357; @symbol_moduledef = [system_icon_destructive__cancel,357,15,46]; ]
+        module system_icon_destructive__cancel {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 357; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 358; @position = 18; @symbol_constdef = [filename,358,18,26]; @symbol_type<0> = [String,358,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_destructive__cancel.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 359; @position = 18; @symbol_constdef = [dithering,359,18,27]; @symbol_type<0> = [String,359,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 362; @symbol_moduledef = [system_icon_light__hint_button_right_bottom,362,15,58]; ]
+        module system_icon_light__hint_button_right_bottom {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 362; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 363; @position = 18; @symbol_constdef = [filename,363,18,26]; @symbol_type<0> = [String,363,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_dark__hint_button_right_bottom.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 364; @position = 18; @symbol_constdef = [dithering,364,18,27]; @symbol_type<0> = [String,364,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 367; @symbol_moduledef = [prompt_loc__title,367,15,32]; ]
+        module prompt_loc__title {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 367; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 368; @position = 18; @symbol_constdef = [x,368,18,19]; @symbol_type<0> = [Number,368,23,29]; ]
+            const x as Number = 71;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 369; @position = 18; @symbol_constdef = [y,369,18,19]; @symbol_type<0> = [Number,369,23,29]; ]
+            const y as Number = 33;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 372; @symbol_moduledef = [confirmation_font_enhanced_readability__body,372,15,59]; ]
+        module confirmation_font_enhanced_readability__body {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 372; ]
+            <init> {
+[ "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen" 373 18 ]
+                symbol [ Graphics %tmp.55 373 34 42 ];
+                %tmp.55 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.56 373 43 62 ];
+                %tmp.56 = getv %tmp.55 :TEXT_JUSTIFY_CENTER;
+                symbol [ Graphics %tmp.57 373 63 71 ];
+                %tmp.57 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_VCENTER %tmp.58 373 72 92 ];
+                %tmp.58 = getv %tmp.57 :TEXT_JUSTIFY_VCENTER;
+                %tmp.59 = bitor %tmp.56 %tmp.58;
+                putv self :justification %tmp.59;
+[ "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen" 374 18 ]
+                symbol [ Graphics %tmp.60 374 25 33 ];
+                %tmp.60 = getm $.Toybox.Graphics;
+                symbol [ FONT_SMALL %tmp.61 374 34 44 ];
+                %tmp.61 = getv %tmp.60 :FONT_SMALL;
+                putv self :font %tmp.61;
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 373; @position = 18; @symbol_constdef = [justification,373,18,31]; ]
+            const justification;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 374; @position = 18; @symbol_constdef = [font,374,18,22]; ]
+            const font;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 377; @symbol_moduledef = [prompt_color_light__title,377,15,40]; ]
+        module prompt_color_light__title {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 377; ]
+            <init> {
+[ "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen" 379 18 ]
+                symbol [ Graphics %tmp.62 379 31 39 ];
+                %tmp.62 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.63 379 40 57 ];
+                %tmp.63 = getv %tmp.62 :COLOR_TRANSPARENT;
+                putv self :background %tmp.63;
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 378; @position = 18; @symbol_constdef = [color,378,18,23]; @symbol_type<0> = [Number,378,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 379; @position = 18; @symbol_constdef = [background,379,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 382; @symbol_moduledef = [system_icon_dark__hint_button_right_top,382,15,54]; ]
+        module system_icon_dark__hint_button_right_top {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 382; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 383; @position = 18; @symbol_constdef = [filename,383,18,26]; @symbol_type<0> = [String,383,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_dark__hint_button_right_top.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 384; @position = 18; @symbol_constdef = [dithering,384,18,27]; @symbol_type<0> = [String,384,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 387; @symbol_moduledef = [system_icon_dark__hint_button_left_middle,387,15,56]; ]
+        module system_icon_dark__hint_button_left_middle {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 387; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 388; @position = 18; @symbol_constdef = [filename,388,18,26]; @symbol_type<0> = [String,388,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_dark__hint_button_left_middle.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 389; @position = 18; @symbol_constdef = [dithering,389,18,27]; @symbol_type<0> = [String,389,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 392; @symbol_moduledef = [confirmation_icon_dark__hint_keep,392,15,48]; ]
+        module confirmation_icon_dark__hint_keep {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 392; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 393; @position = 18; @symbol_constdef = [filename,393,18,26]; @symbol_type<0> = [String,393,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\confirmation_icon__hint_keep.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 394; @position = 18; @symbol_constdef = [dithering,394,18,27]; @symbol_type<0> = [String,394,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 397; @symbol_moduledef = [system_icon_light__cancel,397,15,40]; ]
+        module system_icon_light__cancel {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 397; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 398; @position = 18; @symbol_constdef = [filename,398,18,26]; @symbol_type<0> = [String,398,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_dark__cancel.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 399; @position = 18; @symbol_constdef = [compress,399,18,26]; @symbol_type<0> = [String,399,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 400; @position = 18; @symbol_constdef = [dithering,400,18,27]; @symbol_type<0> = [String,400,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 401; @position = 18; @symbol_constdef = [automaticPalette,401,18,34]; @symbol_type<0> = [String,401,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 404; @symbol_moduledef = [confirmation_icon_light__hint_reject,404,15,51]; ]
+        module confirmation_icon_light__hint_reject {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 404; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 405; @position = 18; @symbol_constdef = [filename,405,18,26]; @symbol_type<0> = [String,405,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\confirmation_icon__hint_reject.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 406; @position = 18; @symbol_constdef = [dithering,406,18,27]; @symbol_type<0> = [String,406,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 409; @symbol_moduledef = [system_icon_light__about,409,15,39]; ]
+        module system_icon_light__about {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 409; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 410; @position = 18; @symbol_constdef = [filename,410,18,26]; @symbol_type<0> = [String,410,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_dark__about.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 411; @position = 18; @symbol_constdef = [compress,411,18,26]; @symbol_type<0> = [String,411,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 412; @position = 18; @symbol_constdef = [dithering,412,18,27]; @symbol_type<0> = [String,412,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 413; @position = 18; @symbol_constdef = [automaticPalette,413,18,34]; @symbol_type<0> = [String,413,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 416; @symbol_moduledef = [system_size__toast_icon,416,15,38]; ]
+        module system_size__toast_icon {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 416; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 417; @position = 18; @symbol_constdef = [scaleX,417,18,24]; @symbol_type<0> = [Number,417,28,34]; ]
+            const scaleX as Number = 49;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 418; @position = 18; @symbol_constdef = [scaleY,418,18,24]; @symbol_type<0> = [Number,418,28,34]; ]
+            const scaleY as Number = 49;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 419; @position = 18; @symbol_constdef = [scaleRelativeTo,419,18,33]; @symbol_type<0> = [String,419,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 422; @symbol_moduledef = [system_icon_dark__hint_button_right_middle,422,15,57]; ]
+        module system_icon_dark__hint_button_right_middle {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 422; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 423; @position = 18; @symbol_constdef = [exclude,423,18,25]; @symbol_type<0> = [Boolean,423,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 426; @symbol_moduledef = [confirmation_icon__hint_reject,426,15,45]; ]
+        module confirmation_icon__hint_reject {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 426; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 427; @position = 18; @symbol_constdef = [filename,427,18,26]; @symbol_type<0> = [String,427,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\confirmation_icon__hint_reject.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 428; @position = 18; @symbol_constdef = [dithering,428,18,27]; @symbol_type<0> = [String,428,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 431; @symbol_moduledef = [system_icon_light__hint_action_menu,431,15,50]; ]
+        module system_icon_light__hint_action_menu {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 431; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 432; @position = 18; @symbol_constdef = [filename,432,18,26]; @symbol_type<0> = [String,432,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_dark__hint_button_right_top.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 433; @position = 18; @symbol_constdef = [dithering,433,18,27]; @symbol_type<0> = [String,433,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 436; @symbol_moduledef = [system_icon_light__hint_button_right_middle,436,15,58]; ]
+        module system_icon_light__hint_button_right_middle {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 436; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 437; @position = 18; @symbol_constdef = [exclude,437,18,25]; @symbol_type<0> = [Boolean,437,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 440; @symbol_moduledef = [system_icon_destructive__hint_button_right_middle,440,15,64]; ]
+        module system_icon_destructive__hint_button_right_middle {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 440; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 441; @position = 18; @symbol_constdef = [exclude,441,18,25]; @symbol_type<0> = [Boolean,441,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 444; @symbol_moduledef = [confirmation_loc__hint_reject,444,15,44]; ]
+        module confirmation_loc__hint_reject {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 444; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 445; @position = 18; @symbol_constdef = [x,445,18,19]; @symbol_type<0> = [Number,445,23,29]; ]
+            const x as Number = 13;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 446; @position = 18; @symbol_constdef = [y,446,18,19]; @symbol_type<0> = [Number,446,23,29]; ]
+            const y as Number = 246;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 449; @symbol_moduledef = [confirmation_icon_dark__hint_delete,449,15,50]; ]
+        module confirmation_icon_dark__hint_delete {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 449; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 450; @position = 18; @symbol_constdef = [filename,450,18,26]; @symbol_type<0> = [String,450,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\confirmation_icon__hint_delete.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 451; @position = 18; @symbol_constdef = [dithering,451,18,27]; @symbol_type<0> = [String,451,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 454; @symbol_moduledef = [activity_color_dark__background,454,15,46]; ]
+        module activity_color_dark__background {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 454; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 455; @position = 18; @symbol_constdef = [color,455,18,23]; @symbol_type<0> = [Number,455,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 456; @position = 18; @symbol_constdef = [background,456,18,28]; @symbol_type<0> = [Number,456,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 459; @symbol_moduledef = [system_icon_light__hint_button_left_bottom,459,15,57]; ]
+        module system_icon_light__hint_button_left_bottom {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 459; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 460; @position = 18; @symbol_constdef = [filename,460,18,26]; @symbol_type<0> = [String,460,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_dark__hint_button_left_bottom.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 461; @position = 18; @symbol_constdef = [dithering,461,18,27]; @symbol_type<0> = [String,461,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 464; @symbol_moduledef = [system_icon_positive__hint_button_left_middle,464,15,60]; ]
+        module system_icon_positive__hint_button_left_middle {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 464; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 465; @position = 18; @symbol_constdef = [filename,465,18,26]; @symbol_type<0> = [String,465,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_positive__hint_button_left_middle.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 466; @position = 18; @symbol_constdef = [dithering,466,18,27]; @symbol_type<0> = [String,466,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 469; @symbol_moduledef = [system_size__menu_icon,469,15,37]; ]
+        module system_size__menu_icon {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 469; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 470; @position = 18; @symbol_constdef = [scaleX,470,18,24]; @symbol_type<0> = [Number,470,28,34]; ]
+            const scaleX as Number = 65;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 471; @position = 18; @symbol_constdef = [scaleY,471,18,24]; @symbol_type<0> = [Number,471,28,34]; ]
+            const scaleY as Number = 91;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 472; @position = 18; @symbol_constdef = [scaleRelativeTo,472,18,33]; @symbol_type<0> = [String,472,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 475; @symbol_moduledef = [system_icon_destructive__warning,475,15,47]; ]
+        module system_icon_destructive__warning {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 475; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 476; @position = 18; @symbol_constdef = [filename,476,18,26]; @symbol_type<0> = [String,476,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_destructive__warning.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 477; @position = 18; @symbol_constdef = [dithering,477,18,27]; @symbol_type<0> = [String,477,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 480; @symbol_moduledef = [system_loc__hint_button_right_middle,480,15,51]; ]
+        module system_loc__hint_button_right_middle {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 480; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 481; @position = 18; @symbol_constdef = [exclude,481,18,25]; @symbol_type<0> = [Boolean,481,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 484; @symbol_moduledef = [system_icon_dark__cancel,484,15,39]; ]
+        module system_icon_dark__cancel {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 484; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 485; @position = 18; @symbol_constdef = [filename,485,18,26]; @symbol_type<0> = [String,485,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_dark__cancel.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 486; @position = 18; @symbol_constdef = [compress,486,18,26]; @symbol_type<0> = [String,486,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 487; @position = 18; @symbol_constdef = [dithering,487,18,27]; @symbol_type<0> = [String,487,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 488; @position = 18; @symbol_constdef = [automaticPalette,488,18,34]; @symbol_type<0> = [String,488,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 491; @symbol_moduledef = [prompt_size__body_with_title,491,15,43]; ]
+        module prompt_size__body_with_title {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 491; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 492; @position = 18; @symbol_constdef = [width,492,18,23]; @symbol_type<0> = [Number,492,27,33]; ]
+            const width as Number = 260;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 493; @position = 18; @symbol_constdef = [height,493,18,24]; @symbol_type<0> = [Number,493,28,34]; ]
+            const height as Number = 214;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 496; @symbol_moduledef = [system_loc__hint_button_right_top,496,15,48]; ]
+        module system_loc__hint_button_right_top {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 496; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 497; @position = 18; @symbol_constdef = [x,497,18,19]; @symbol_type<0> = [Number,497,23,29]; ]
+            const x as Number = 323;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 498; @position = 18; @symbol_constdef = [y,498,18,19]; @symbol_type<0> = [Number,498,23,29]; ]
+            const y as Number = 73;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 501; @symbol_moduledef = [system_color_light__text,501,15,39]; ]
+        module system_color_light__text {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 501; ]
+            <init> {
+[ "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen" 503 18 ]
+                symbol [ Graphics %tmp.64 503 31 39 ];
+                %tmp.64 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.65 503 40 57 ];
+                %tmp.65 = getv %tmp.64 :COLOR_TRANSPARENT;
+                putv self :background %tmp.65;
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 502; @position = 18; @symbol_constdef = [color,502,18,23]; @symbol_type<0> = [Number,502,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 503; @position = 18; @symbol_constdef = [background,503,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 506; @symbol_moduledef = [system_icon_light__check,506,15,39]; ]
+        module system_icon_light__check {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 506; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 507; @position = 18; @symbol_constdef = [filename,507,18,26]; @symbol_type<0> = [String,507,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_dark__check.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 508; @position = 18; @symbol_constdef = [compress,508,18,26]; @symbol_type<0> = [String,508,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 509; @position = 18; @symbol_constdef = [dithering,509,18,27]; @symbol_type<0> = [String,509,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 510; @position = 18; @symbol_constdef = [automaticPalette,510,18,34]; @symbol_type<0> = [String,510,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 513; @symbol_moduledef = [confirmation_input__reject,513,15,41]; ]
+        module confirmation_input__reject {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 513; ]
+            <init> {
+[ "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen" 514 18 ]
+                symbol [ WatchUi %tmp.66 514 27 34 ];
+                %tmp.66 = getm $.Toybox.WatchUi;
+                symbol [ KEY_DOWN %tmp.67 514 35 43 ];
+                %tmp.67 = getv %tmp.66 :KEY_DOWN;
+                putv self :button %tmp.67;
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 514; @position = 18; @symbol_constdef = [button,514,18,24]; ]
+            const button;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 517; @symbol_moduledef = [system_icon_light__revert,517,15,40]; ]
+        module system_icon_light__revert {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 517; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 518; @position = 18; @symbol_constdef = [filename,518,18,26]; @symbol_type<0> = [String,518,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_dark__revert.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 519; @position = 18; @symbol_constdef = [compress,519,18,26]; @symbol_type<0> = [String,519,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 520; @position = 18; @symbol_constdef = [dithering,520,18,27]; @symbol_type<0> = [String,520,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 521; @position = 18; @symbol_constdef = [automaticPalette,521,18,34]; @symbol_type<0> = [String,521,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 524; @symbol_moduledef = [system_size__subwindow,524,15,37]; ]
+        module system_size__subwindow {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 524; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 525; @position = 18; @symbol_constdef = [exclude,525,18,25]; @symbol_type<0> = [Boolean,525,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 528; @symbol_moduledef = [system_icon_positive__hint_button_left_bottom,528,15,60]; ]
+        module system_icon_positive__hint_button_left_bottom {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 528; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 529; @position = 18; @symbol_constdef = [filename,529,18,26]; @symbol_type<0> = [String,529,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_positive__hint_button_left_bottom.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 530; @position = 18; @symbol_constdef = [dithering,530,18,27]; @symbol_type<0> = [String,530,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 533; @symbol_moduledef = [system_icon_dark__check,533,15,38]; ]
+        module system_icon_dark__check {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 533; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 534; @position = 18; @symbol_constdef = [filename,534,18,26]; @symbol_type<0> = [String,534,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_dark__check.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 535; @position = 18; @symbol_constdef = [compress,535,18,26]; @symbol_type<0> = [String,535,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 536; @position = 18; @symbol_constdef = [dithering,536,18,27]; @symbol_type<0> = [String,536,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 537; @position = 18; @symbol_constdef = [automaticPalette,537,18,34]; @symbol_type<0> = [String,537,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 540; @symbol_moduledef = [confirmation_loc__hint_keep,540,15,42]; ]
+        module confirmation_loc__hint_keep {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 540; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 541; @position = 18; @symbol_constdef = [x,541,18,19]; @symbol_type<0> = [Number,541,23,29]; ]
+            const x as Number = 13;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 542; @position = 18; @symbol_constdef = [y,542,18,19]; @symbol_type<0> = [Number,542,23,29]; ]
+            const y as Number = 246;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 545; @symbol_moduledef = [confirmation_loc__hint_delete,545,15,44]; ]
+        module confirmation_loc__hint_delete {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 545; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 546; @position = 18; @symbol_constdef = [x,546,18,19]; @symbol_type<0> = [Number,546,23,29]; ]
+            const x as Number = 323;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 547; @position = 18; @symbol_constdef = [y,547,18,19]; @symbol_type<0> = [Number,547,23,29]; ]
+            const y as Number = 75;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 550; @symbol_moduledef = [system_icon_positive__hint_action_menu,550,15,53]; ]
+        module system_icon_positive__hint_action_menu {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 550; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 551; @position = 18; @symbol_constdef = [filename,551,18,26]; @symbol_type<0> = [String,551,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_positive__hint_button_right_top.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 552; @position = 18; @symbol_constdef = [dithering,552,18,27]; @symbol_type<0> = [String,552,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 555; @symbol_moduledef = [system_icon_positive__hint_button_right_middle,555,15,61]; ]
+        module system_icon_positive__hint_button_right_middle {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 555; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 556; @position = 18; @symbol_constdef = [exclude,556,18,25]; @symbol_type<0> = [Boolean,556,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 559; @symbol_moduledef = [system_icon_light__hint_button_left_middle,559,15,57]; ]
+        module system_icon_light__hint_button_left_middle {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 559; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 560; @position = 18; @symbol_constdef = [filename,560,18,26]; @symbol_type<0> = [String,560,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_dark__hint_button_left_middle.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 561; @position = 18; @symbol_constdef = [dithering,561,18,27]; @symbol_type<0> = [String,561,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 564; @symbol_moduledef = [system_icon_dark__hint_button_right_bottom,564,15,57]; ]
+        module system_icon_dark__hint_button_right_bottom {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 564; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 565; @position = 18; @symbol_constdef = [filename,565,18,26]; @symbol_type<0> = [String,565,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_dark__hint_button_right_bottom.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 566; @position = 18; @symbol_constdef = [dithering,566,18,27]; @symbol_type<0> = [String,566,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 569; @symbol_moduledef = [system_icon_positive__hint_button_right_bottom,569,15,61]; ]
+        module system_icon_positive__hint_button_right_bottom {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 569; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 570; @position = 18; @symbol_constdef = [filename,570,18,26]; @symbol_type<0> = [String,570,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_positive__hint_button_right_bottom.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 571; @position = 18; @symbol_constdef = [dithering,571,18,27]; @symbol_type<0> = [String,571,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 574; @symbol_moduledef = [system_icon_dark__revert,574,15,39]; ]
+        module system_icon_dark__revert {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 574; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 575; @position = 18; @symbol_constdef = [filename,575,18,26]; @symbol_type<0> = [String,575,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_dark__revert.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 576; @position = 18; @symbol_constdef = [compress,576,18,26]; @symbol_type<0> = [String,576,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 577; @position = 18; @symbol_constdef = [dithering,577,18,27]; @symbol_type<0> = [String,577,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 578; @position = 18; @symbol_constdef = [automaticPalette,578,18,34]; @symbol_type<0> = [String,578,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 581; @symbol_moduledef = [confirmation_icon_light__hint_delete,581,15,51]; ]
+        module confirmation_icon_light__hint_delete {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 581; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 582; @position = 18; @symbol_constdef = [filename,582,18,26]; @symbol_type<0> = [String,582,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\confirmation_icon__hint_delete.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 583; @position = 18; @symbol_constdef = [dithering,583,18,27]; @symbol_type<0> = [String,583,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 586; @symbol_moduledef = [system_icon_dark__question,586,15,41]; ]
+        module system_icon_dark__question {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 586; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 587; @position = 18; @symbol_constdef = [filename,587,18,26]; @symbol_type<0> = [String,587,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_dark__question.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 588; @position = 18; @symbol_constdef = [compress,588,18,26]; @symbol_type<0> = [String,588,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 589; @position = 18; @symbol_constdef = [dithering,589,18,27]; @symbol_type<0> = [String,589,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 590; @position = 18; @symbol_constdef = [automaticPalette,590,18,34]; @symbol_type<0> = [String,590,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 593; @symbol_moduledef = [system_icon_light__discard,593,15,41]; ]
+        module system_icon_light__discard {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 593; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 594; @position = 18; @symbol_constdef = [filename,594,18,26]; @symbol_type<0> = [String,594,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_dark__discard.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 595; @position = 18; @symbol_constdef = [compress,595,18,26]; @symbol_type<0> = [String,595,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 596; @position = 18; @symbol_constdef = [dithering,596,18,27]; @symbol_type<0> = [String,596,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 597; @position = 18; @symbol_constdef = [automaticPalette,597,18,34]; @symbol_type<0> = [String,597,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 600; @symbol_moduledef = [device_info,600,15,26]; ]
+        module device_info {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 600; ]
+            <init> {
+[ "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen" 602 18 ]
+                symbol [ Toybox %tmp.69 602 32 38 ];
+                %tmp.69 = getv ? :Toybox;
+                symbol [ System %tmp.70 602 39 45 ];
+                %tmp.70 = getv %tmp.69 :System;
+                symbol [ SCREEN_SHAPE_ROUND %tmp.71 602 46 64 ];
+                %tmp.71 = getv %tmp.70 :SCREEN_SHAPE_ROUND;
+                putv self :screenShape %tmp.71;
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 601; @position = 18; @symbol_constdef = [screenWidth,601,18,29]; @symbol_type<0> = [Number,601,33,39]; ]
+            const screenWidth as Number = 390;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 602; @position = 18; @symbol_constdef = [screenShape,602,18,29]; ]
+            const screenShape;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 603; @position = 18; @symbol_constdef = [hasNightMode,603,18,30]; @symbol_type<0> = [Boolean,603,34,41]; ]
+            const hasNightMode as Boolean = false;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 604; @position = 18; @symbol_constdef = [hasGpu,604,18,24]; @symbol_type<0> = [Boolean,604,28,35]; ]
+            const hasGpu as Boolean = true;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 605; @position = 18; @symbol_constdef = [screenHeight,605,18,30]; @symbol_type<0> = [Number,605,34,40]; ]
+            const screenHeight as Number = 390;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 606; @position = 18; @symbol_constdef = [hasTouchScreen,606,18,32]; @symbol_type<0> = [Boolean,606,36,43]; ]
+            const hasTouchScreen as Boolean = true;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 607; @position = 18; @symbol_constdef = [hasEnhancedReadabilityMode,607,18,44]; @symbol_type<0> = [Boolean,607,48,55]; ]
+            const hasEnhancedReadabilityMode as Boolean = true;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 610; @symbol_moduledef = [confirmation_icon_dark__hint_confirm,610,15,51]; ]
+        module confirmation_icon_dark__hint_confirm {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 610; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 611; @position = 18; @symbol_constdef = [filename,611,18,26]; @symbol_type<0> = [String,611,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\confirmation_icon__hint_completion.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 612; @position = 18; @symbol_constdef = [dithering,612,18,27]; @symbol_type<0> = [String,612,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 615; @symbol_moduledef = [prompt_font__body_no_title,615,15,41]; ]
+        module prompt_font__body_no_title {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 615; ]
+            <init> {
+[ "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen" 616 18 ]
+                symbol [ Graphics %tmp.72 616 34 42 ];
+                %tmp.72 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.73 616 43 62 ];
+                %tmp.73 = getv %tmp.72 :TEXT_JUSTIFY_CENTER;
+                symbol [ Graphics %tmp.74 616 63 71 ];
+                %tmp.74 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_VCENTER %tmp.75 616 72 92 ];
+                %tmp.75 = getv %tmp.74 :TEXT_JUSTIFY_VCENTER;
+                %tmp.76 = bitor %tmp.73 %tmp.75;
+                putv self :justification %tmp.76;
+[ "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen" 617 18 ]
+                symbol [ Graphics %tmp.77 617 25 33 ];
+                %tmp.77 = getm $.Toybox.Graphics;
+                symbol [ FONT_XTINY %tmp.78 617 34 44 ];
+                %tmp.78 = getv %tmp.77 :FONT_XTINY;
+                putv self :font %tmp.78;
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 616; @position = 18; @symbol_constdef = [justification,616,18,31]; ]
+            const justification;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 617; @position = 18; @symbol_constdef = [font,617,18,22]; ]
+            const font;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 620; @symbol_moduledef = [prompt_size__title_icon,620,15,38]; ]
+        module prompt_size__title_icon {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 620; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 621; @position = 18; @symbol_constdef = [scaleX,621,18,24]; @symbol_type<0> = [Float,621,28,33]; ]
+            const scaleX as Float = 0.13;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 622; @position = 18; @symbol_constdef = [scaleRelativeTo,622,18,33]; @symbol_type<0> = [String,622,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 625; @symbol_moduledef = [system_icon_dark__warning,625,15,40]; ]
+        module system_icon_dark__warning {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 625; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 626; @position = 18; @symbol_constdef = [filename,626,18,26]; @symbol_type<0> = [String,626,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_dark__warning.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 627; @position = 18; @symbol_constdef = [compress,627,18,26]; @symbol_type<0> = [String,627,30,36]; ]
+            const compress as String = "true";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 628; @position = 18; @symbol_constdef = [dithering,628,18,27]; @symbol_type<0> = [String,628,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 629; @position = 18; @symbol_constdef = [automaticPalette,629,18,34]; @symbol_type<0> = [String,629,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 632; @symbol_moduledef = [prompt_loc__title_icon,632,15,37]; ]
+        module prompt_loc__title_icon {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 632; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 633; @position = 18; @symbol_constdef = [x,633,18,19]; @symbol_type<0> = [Number,633,23,29]; ]
+            const x as Number = 195;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 634; @position = 18; @symbol_constdef = [y,634,18,19]; @symbol_type<0> = [Number,634,23,29]; ]
+            const y as Number = 32;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 635; @position = 18; @symbol_constdef = [horizontalJustification,635,18,41]; @symbol_type<0> = [String,635,45,51]; ]
+            const horizontalJustification as String = "center";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 636; @position = 18; @symbol_constdef = [verticalJustification,636,18,39]; @symbol_type<0> = [String,636,43,49]; ]
+            const verticalJustification as String = "center";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 639; @symbol_moduledef = [prompt_font_enhanced_readability__title,639,15,54]; ]
+        module prompt_font_enhanced_readability__title {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 639; ]
+            <init> {
+[ "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen" 640 18 ]
+                symbol [ Graphics %tmp.79 640 34 42 ];
+                %tmp.79 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.80 640 43 62 ];
+                %tmp.80 = getv %tmp.79 :TEXT_JUSTIFY_CENTER;
+                symbol [ Graphics %tmp.81 640 63 71 ];
+                %tmp.81 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_VCENTER %tmp.82 640 72 92 ];
+                %tmp.82 = getv %tmp.81 :TEXT_JUSTIFY_VCENTER;
+                %tmp.83 = bitor %tmp.80 %tmp.82;
+                putv self :justification %tmp.83;
+[ "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen" 641 18 ]
+                symbol [ Graphics %tmp.84 641 25 33 ];
+                %tmp.84 = getm $.Toybox.Graphics;
+                symbol [ FONT_MEDIUM %tmp.85 641 34 45 ];
+                %tmp.85 = getv %tmp.84 :FONT_MEDIUM;
+                putv self :font %tmp.85;
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 640; @position = 18; @symbol_constdef = [justification,640,18,31]; ]
+            const justification;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 641; @position = 18; @symbol_constdef = [font,641,18,22]; ]
+            const font;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 644; @symbol_moduledef = [prompt_color_dark__body,644,15,38]; ]
+        module prompt_color_dark__body {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 644; ]
+            <init> {
+[ "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen" 646 18 ]
+                symbol [ Graphics %tmp.86 646 31 39 ];
+                %tmp.86 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.87 646 40 57 ];
+                %tmp.87 = getv %tmp.86 :COLOR_TRANSPARENT;
+                putv self :background %tmp.87;
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 645; @position = 18; @symbol_constdef = [color,645,18,23]; @symbol_type<0> = [Number,645,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 646; @position = 18; @symbol_constdef = [background,646,18,28]; ]
+            const background;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 649; @symbol_moduledef = [confirmation_icon__hint_delete,649,15,45]; ]
+        module confirmation_icon__hint_delete {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 649; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 650; @position = 18; @symbol_constdef = [filename,650,18,26]; @symbol_type<0> = [String,650,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\confirmation_icon__hint_delete.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 651; @position = 18; @symbol_constdef = [dithering,651,18,27]; @symbol_type<0> = [String,651,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 654; @symbol_moduledef = [system_icon_light__hint_button_right_top,654,15,55]; ]
+        module system_icon_light__hint_button_right_top {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 654; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 655; @position = 18; @symbol_constdef = [filename,655,18,26]; @symbol_type<0> = [String,655,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_dark__hint_button_right_top.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 656; @position = 18; @symbol_constdef = [dithering,656,18,27]; @symbol_type<0> = [String,656,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 659; @symbol_moduledef = [confirmation_size__body,659,15,38]; ]
+        module confirmation_size__body {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 659; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 660; @position = 18; @symbol_constdef = [width,660,18,23]; @symbol_type<0> = [Number,660,27,33]; ]
+            const width as Number = 268;
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 661; @position = 18; @symbol_constdef = [height,661,18,24]; @symbol_type<0> = [Number,661,28,34]; ]
+            const height as Number = 212;
+        }
+        [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 664; @symbol_moduledef = [system_icon_positive__check,664,15,42]; ]
+        module system_icon_positive__check {
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 664; ]
+            <init> {
+            }
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 665; @position = 18; @symbol_constdef = [filename,665,18,26]; @symbol_type<0> = [String,665,30,36]; ]
+            const filename as String = "C:\\Users\\mzube\\AppData\\Roaming\\Garmin\\ConnectIQ\\Devices\\fr57042mm\\system_icon_positive__check.svg";
+            [ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 666; @position = 18; @symbol_constdef = [dithering,666,18,27]; @symbol_type<0> = [String,666,31,37]; ]
+            const dithering as String = "none";
+        }
+    }
+}
+[ @file = "c:\Users\mzube\OneDrive\testProject\bin\gen\006-B4574-00\source\Rez.mcgen"; @line = 1; ]
+<init> {
+}

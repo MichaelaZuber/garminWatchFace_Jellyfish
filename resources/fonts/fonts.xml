@@ -1,0 +1,6 @@
+<fonts>
+<font id = "IconFont" antialias="true" filename = "iconFont.fnt" />
+<font id = "SmallFont" antialias="true" filename = "SmallFont.fnt"/>
+<font id = "MedFont" antialias="true" filename = "MedFont.fnt"/>
+<font id = "LargeFont" antialias="true" filename = "LargeFont1.fnt"/>
+</fonts>

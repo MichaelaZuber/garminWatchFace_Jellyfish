@@ -1,0 +1,360 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<debugInfo>
+    <manifest filename="C:\Users\mzube\OneDrive\testProject\manifest.xml"/>
+    <pcToLineNum>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="1" lineNum="10" parent="globals/testProjectView" pc="268435460" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectApp.mc" id="2" lineNum="31" parent="globals" pc="268435472" symbol="getApp"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectApp.mc" id="2" lineNum="32" parent="globals" pc="268435482" symbol="getApp"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectBackground.mc" id="3" lineNum="6" parent="globals/Background" pc="268435493" symbol="&lt;init&gt;"/>
+        <entry filename="c:\\Users\\mzube\\OneDrive\\testProject\\bin\\gen\\006-B4574-00\\source\\Rez.mcgen" id="4" lineNum="7" parent="globals/Rez" pc="268435505" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectApp.mc" id="5" lineNum="5" parent="globals/testProjectApp" pc="268435525" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="8" lineNum="22" parent="globals/testProjectView" pc="268435537" symbol="onLayout"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="10" lineNum="14" parent="globals/testProjectView" pc="268435540" symbol="initialize"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="10" lineNum="15" parent="globals/testProjectView" pc="268435542" symbol="initialize"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="10" lineNum="17" parent="globals/testProjectView" pc="268435554" symbol="initialize"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="10" lineNum="17" parent="globals/testProjectView" pc="268435573" symbol="initialize"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="33" parent="globals/testProjectView" pc="268435599" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="46" parent="globals/testProjectView" pc="268435602" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="47" parent="globals/testProjectView" pc="268435618" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="50" parent="globals/testProjectView" pc="268435626" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="51" parent="globals/testProjectView" pc="268435659" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="54" parent="globals/testProjectView" pc="268435673" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="55" parent="globals/testProjectView" pc="268435680" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="57" parent="globals/testProjectView" pc="268435692" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="58" parent="globals/testProjectView" pc="268435717" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="60" parent="globals/testProjectView" pc="268435725" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="62" parent="globals/testProjectView" pc="268435740" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="63" parent="globals/testProjectView" pc="268435759" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="64" parent="globals/testProjectView" pc="268435767" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="75" parent="globals/testProjectView" pc="268435780" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="76" parent="globals/testProjectView" pc="268435788" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="77" parent="globals/testProjectView" pc="268435796" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="84" parent="globals/testProjectView" pc="268435804" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="85" parent="globals/testProjectView" pc="268435820" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="87" parent="globals/testProjectView" pc="268435828" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="89" parent="globals/testProjectView" pc="268435847" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="94" parent="globals/testProjectView" pc="268435935" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="96" parent="globals/testProjectView" pc="268435942" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="97" parent="globals/testProjectView" pc="268435949" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="99" parent="globals/testProjectView" pc="268435956" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="100" parent="globals/testProjectView" pc="268435963" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="103" parent="globals/testProjectView" pc="268435970" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="106" parent="globals/testProjectView" pc="268435989" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="107" parent="globals/testProjectView" pc="268435996" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="110" parent="globals/testProjectView" pc="268436006" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="112" parent="globals/testProjectView" pc="268436016" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="113" parent="globals/testProjectView" pc="268436063" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="114" parent="globals/testProjectView" pc="268436070" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="116" parent="globals/testProjectView" pc="268436077" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="117" parent="globals/testProjectView" pc="268436089" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="119" parent="globals/testProjectView" pc="268436101" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="120" parent="globals/testProjectView" pc="268436134" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="121" parent="globals/testProjectView" pc="268436167" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="122" parent="globals/testProjectView" pc="268436200" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="125" parent="globals/testProjectView" pc="268436233" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="127" parent="globals/testProjectView" pc="268436245" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="133" parent="globals/testProjectView" pc="268436253" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="134" parent="globals/testProjectView" pc="268436262" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="135" parent="globals/testProjectView" pc="268436270" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="136" parent="globals/testProjectView" pc="268436286" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="139" parent="globals/testProjectView" pc="268436304" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="144" parent="globals/testProjectView" pc="268436313" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="145" parent="globals/testProjectView" pc="268436328" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="148" parent="globals/testProjectView" pc="268436338" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="149" parent="globals/testProjectView" pc="268436355" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="153" parent="globals/testProjectView" pc="268436378" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="154" parent="globals/testProjectView" pc="268436395" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="158" parent="globals/testProjectView" pc="268436457" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="159" parent="globals/testProjectView" pc="268436479" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="160" parent="globals/testProjectView" pc="268436486" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="161" parent="globals/testProjectView" pc="268436505" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="162" parent="globals/testProjectView" pc="268436546" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="163" parent="globals/testProjectView" pc="268436568" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="164" parent="globals/testProjectView" pc="268436609" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="165" parent="globals/testProjectView" pc="268436631" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="166" parent="globals/testProjectView" pc="268436666" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="167" parent="globals/testProjectView" pc="268436688" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="168" parent="globals/testProjectView" pc="268436729" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="169" parent="globals/testProjectView" pc="268436751" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="173" parent="globals/testProjectView" pc="268436792" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="174" parent="globals/testProjectView" pc="268436809" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="177" parent="globals/testProjectView" pc="268436838" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="179" parent="globals/testProjectView" pc="268436856" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="180" parent="globals/testProjectView" pc="268436877" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="182" parent="globals/testProjectView" pc="268436884" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="183" parent="globals/testProjectView" pc="268436901" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="188" parent="globals/testProjectView" pc="268436924" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="190" parent="globals/testProjectView" pc="268436941" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="191" parent="globals/testProjectView" pc="268436981" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="194" parent="globals/testProjectView" pc="268437007" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="195" parent="globals/testProjectView" pc="268437022" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="196" parent="globals/testProjectView" pc="268437032" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="197" parent="globals/testProjectView" pc="268437039" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="199" parent="globals/testProjectView" pc="268437061" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="200" parent="globals/testProjectView" pc="268437078" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="203" parent="globals/testProjectView" pc="268437098" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="204" parent="globals/testProjectView" pc="268437115" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="207" parent="globals/testProjectView" pc="268437141" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="210" parent="globals/testProjectView" pc="268437145" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="213" parent="globals/testProjectView" pc="268437153" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="215" parent="globals/testProjectView" pc="268437169" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="217" parent="globals/testProjectView" pc="268437182" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="219" parent="globals/testProjectView" pc="268437205" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="221" parent="globals/testProjectView" pc="268437221" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="223" parent="globals/testProjectView" pc="268437238" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="228" parent="globals/testProjectView" pc="268437251" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="232" parent="globals/testProjectView" pc="268437274" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="234" parent="globals/testProjectView" pc="268437291" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="236" parent="globals/testProjectView" pc="268437304" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="240" parent="globals/testProjectView" pc="268437324" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="241" parent="globals/testProjectView" pc="268437341" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="242" parent="globals/testProjectView" pc="268437367" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="244" parent="globals/testProjectView" pc="268437393" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="245" parent="globals/testProjectView" pc="268437410" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="247" parent="globals/testProjectView" pc="268437427" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="248" parent="globals/testProjectView" pc="268437435" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="249" parent="globals/testProjectView" pc="268437443" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="250" parent="globals/testProjectView" pc="268437451" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="253" parent="globals/testProjectView" pc="268437459" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="254" parent="globals/testProjectView" pc="268437484" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="255" parent="globals/testProjectView" pc="268437501" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="258" parent="globals/testProjectView" pc="268437539" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="260" parent="globals/testProjectView" pc="268437576" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="261" parent="globals/testProjectView" pc="268437593" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="264" parent="globals/testProjectView" pc="268437631" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="268" parent="globals/testProjectView" pc="268437666" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="269" parent="globals/testProjectView" pc="268437686" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="270" parent="globals/testProjectView" pc="268437716" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectView.mc" id="12" lineNum="271" parent="globals/testProjectView" pc="268437746" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectBackground.mc" id="13" lineNum="8" parent="globals/Background" pc="268437762" symbol="initialize"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectBackground.mc" id="13" lineNum="9" parent="globals/Background" pc="268437765" symbol="initialize"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectBackground.mc" id="13" lineNum="13" parent="globals/Background" pc="268437783" symbol="initialize"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectBackground.mc" id="14" lineNum="16" parent="globals/Background" pc="268437800" symbol="draw"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectBackground.mc" id="14" lineNum="18" parent="globals/Background" pc="268437802" symbol="draw"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectBackground.mc" id="14" lineNum="19" parent="globals/Background" pc="268437814" symbol="draw"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectApp.mc" id="15" lineNum="12" parent="globals/testProjectApp" pc="268437823" symbol="onStart"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectApp.mc" id="16" lineNum="25" parent="globals/testProjectApp" pc="268437826" symbol="onSettingsChanged"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectApp.mc" id="16" lineNum="26" parent="globals/testProjectApp" pc="268437828" symbol="onSettingsChanged"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectApp.mc" id="17" lineNum="20" parent="globals/testProjectApp" pc="268437840" symbol="getInitialView"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectApp.mc" id="17" lineNum="21" parent="globals/testProjectApp" pc="268437842" symbol="getInitialView"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectApp.mc" id="18" lineNum="7" parent="globals/testProjectApp" pc="268437868" symbol="initialize"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectApp.mc" id="18" lineNum="8" parent="globals/testProjectApp" pc="268437870" symbol="initialize"/>
+        <entry filename="C:\\Users\\mzube\\OneDrive\\testProject\\source\\testProjectApp.mc" id="19" lineNum="16" parent="globals/testProjectApp" pc="268437883" symbol="onStop"/>
+    </pcToLineNum>
+    <symbolTable>
+        <entry id="8388639" module="true" symbol="Graphics"/>
+        <entry id="6" object="true" symbol="testProjectApp"/>
+        <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
+        <entry id="7" object="true" symbol="testProjectView"/>
+        <entry id="8389683" method="true" symbol="onSettingsChanged"/>
+        <entry field="true" id="22" symbol="ColorRed"/>
+        <entry field="true" id="13" symbol="LargeFont"/>
+        <entry field="true" id="25" symbol="MilitaryFormatTitle"/>
+        <entry id="8388924" module="true" symbol="Gregorian"/>
+        <entry field="true" id="8388611" module="true" symbol="Toybox"/>
+        <entry field="true" id="14" symbol="MedFont"/>
+        <entry field="true" id="19" symbol="ColorBlue"/>
+        <entry field="true" id="16" symbol="AppName"/>
+        <entry id="5" module="true" symbol="globals/Rez/Strings"/>
+        <entry field="true" id="9" symbol="BackgroundIcon"/>
+        <entry id="8388772" module="true" object="true" symbol="Fonts"/>
+        <entry id="8388648" module="true" symbol="WatchUi"/>
+        <entry id="2" module="true" symbol="globals/Rez"/>
+        <entry id="8389124" method="true" symbol="onUpdate"/>
+        <entry field="true" id="11" symbol="StepsIcon"/>
+        <entry id="8391489" module="true" symbol="Weather"/>
+        <entry id="8388771" module="true" object="true" symbol="Drawables"/>
+        <entry id="8389275" method="true" symbol="getApp"/>
+        <entry field="true" id="20" symbol="ColorDarkGray"/>
+        <entry field="true" id="12" symbol="IconFont"/>
+        <entry id="8389122" method="true" symbol="onLayout"/>
+        <entry id="8389376" method="true" symbol="onEnterSleep"/>
+        <entry field="true" id="8389063" symbol="identifier"/>
+        <entry field="true" id="23" symbol="ColorWhite"/>
+        <entry field="true" id="15" symbol="SmallFont"/>
+        <entry field="true" id="18" symbol="ColorBlack"/>
+        <entry id="3" module="true" symbol="globals/Rez/Drawables"/>
+        <entry id="8389377" method="true" symbol="onExitSleep"/>
+        <entry id="8388644" module="true" symbol="System"/>
+        <entry field="true" id="8" symbol="canBurnIn"/>
+        <entry id="8388769" module="true" object="true" symbol="Rez"/>
+        <entry id="8388640" module="true" symbol="Lang"/>
+        <entry id="8389068" method="true" symbol="draw"/>
+        <entry field="true" id="10" symbol="LauncherIcon"/>
+        <entry id="8388610" symbol="statics"/>
+        <entry id="8389123" method="true" symbol="onShow"/>
+        <entry id="8389350" module="true" symbol="globals"/>
+        <entry field="true" id="17" symbol="BackgroundColorTitle"/>
+        <entry field="true" id="8391194" symbol="requiresBurnInProtection"/>
+        <entry id="8391962" module="true" symbol="Complications"/>
+        <entry id="8388770" module="true" object="true" symbol="Strings"/>
+        <entry id="8390146" module="true" object="true" symbol="Background"/>
+        <entry id="8388702" method="true" symbol="initialize"/>
+        <entry id="8389279" method="true" symbol="onStart"/>
+        <entry field="true" id="21" symbol="ColorLightGray"/>
+        <entry id="8389280" method="true" symbol="getInitialView"/>
+        <entry id="8389281" method="true" symbol="onStop"/>
+        <entry field="true" id="24" symbol="ForegroundColorTitle"/>
+        <entry id="4" module="true" symbol="globals/Rez/Fonts"/>
+        <entry id="8389125" method="true" symbol="onHide"/>
+        <entry id="8388635" module="true" symbol="Application"/>
+    </symbolTable>
+    <localVars>
+        <entry arg="true" endPc="268437761" name="dc" stackId="1" startPc="268435599"/>
+        <entry endPc="268437760" name="backImage" stackId="2" startPc="268435602"/>
+        <entry endPc="268437760" name="timeFormat" stackId="3" startPc="268435602"/>
+        <entry endPc="268437760" name="clockTime" stackId="4" startPc="268435602"/>
+        <entry endPc="268437760" name="today" stackId="5" startPc="268435602"/>
+        <entry endPc="268437760" name="hours" stackId="6" startPc="268435602"/>
+        <entry endPc="268437760" name="year" stackId="7" startPc="268435602"/>
+        <entry endPc="268437760" name="month" stackId="8" startPc="268435602"/>
+        <entry endPc="268437760" name="day" stackId="9" startPc="268435602"/>
+        <entry endPc="268437760" name="k1" stackId="10" startPc="268435602"/>
+        <entry endPc="268437760" name="min" stackId="11" startPc="268435602"/>
+        <entry endPc="268437760" name="dayFraction" stackId="12" startPc="268435602"/>
+        <entry endPc="268437760" name="julianDate" stackId="13" startPc="268435602"/>
+        <entry endPc="268437760" name="moonCycle" stackId="14" startPc="268435602"/>
+        <entry endPc="268437760" name="refNewMoon" stackId="15" startPc="268435602"/>
+        <entry endPc="268437760" name="daysSinceNewMoon" stackId="16" startPc="268435602"/>
+        <entry endPc="268437760" name="moonAge" stackId="17" startPc="268435602"/>
+        <entry endPc="268437760" name="timeString" stackId="18" startPc="268435602"/>
+        <entry endPc="268437760" name="weekdayArray" stackId="19" startPc="268435602"/>
+        <entry endPc="268437760" name="monthArray" stackId="20" startPc="268435602"/>
+        <entry endPc="268437760" name="centerX" stackId="21" startPc="268435602"/>
+        <entry endPc="268437760" name="centerY" stackId="22" startPc="268435602"/>
+        <entry endPc="268437760" name="iconsFont" stackId="23" startPc="268435602"/>
+        <entry endPc="268437760" name="smallFont" stackId="24" startPc="268435602"/>
+        <entry endPc="268437760" name="medFont" stackId="25" startPc="268435602"/>
+        <entry endPc="268437760" name="largeFont" stackId="26" startPc="268435602"/>
+        <entry endPc="268437760" name="activityInfo" stackId="27" startPc="268435602"/>
+        <entry endPc="268437760" name="userSteps" stackId="28" startPc="268435602"/>
+        <entry endPc="268437760" name="timeDim" stackId="29" startPc="268435602"/>
+        <entry endPc="268437760" name="timeY" stackId="30" startPc="268435602"/>
+        <entry endPc="268437760" name="dateDim" stackId="31" startPc="268435602"/>
+        <entry endPc="268437760" name="dateY" stackId="32" startPc="268435602"/>
+        <entry endPc="268437760" name="stepsDim" stackId="33" startPc="268435602"/>
+        <entry endPc="268437760" name="stepsX" stackId="34" startPc="268435602"/>
+        <entry endPc="268437760" name="stepsY" stackId="35" startPc="268435602"/>
+        <entry endPc="268437760" name="batteryPercent" stackId="36" startPc="268435602"/>
+        <entry endPc="268437760" name="batteryText" stackId="37" startPc="268435602"/>
+        <entry endPc="268437760" name="batteryDim" stackId="38" startPc="268435602"/>
+        <entry endPc="268437760" name="rectangleHeight" stackId="39" startPc="268435602"/>
+        <entry endPc="268437760" name="rectangleX" stackId="40" startPc="268435602"/>
+        <entry endPc="268437760" name="rectangleY" stackId="41" startPc="268435602"/>
+        <entry endPc="268437760" name="fillX" stackId="42" startPc="268435602"/>
+        <entry endPc="268437760" name="currentLocation" stackId="43" startPc="268435602"/>
+        <entry endPc="268437760" name="sunriseTime" stackId="44" startPc="268435602"/>
+        <entry endPc="268437760" name="sunsetTime" stackId="45" startPc="268435602"/>
+        <entry endPc="268437760" name="sunriseInfo" stackId="46" startPc="268435602"/>
+        <entry endPc="268437760" name="sunsetInfo" stackId="47" startPc="268435602"/>
+        <entry endPc="268437760" name="sunriseHour" stackId="48" startPc="268435602"/>
+        <entry endPc="268437760" name="sunriseMin" stackId="49" startPc="268435602"/>
+        <entry endPc="268437760" name="sunsetHour" stackId="50" startPc="268435602"/>
+        <entry endPc="268437760" name="sunsetMin" stackId="51" startPc="268435602"/>
+        <entry endPc="268437798" name="dictionary" stackId="1" startPc="268437765"/>
+        <entry arg="true" endPc="268437822" name="dc" stackId="1" startPc="268437800"/>
+    </localVars>
+    <deviceInfo deviceVersion="5c7ae9cf907f88c116a91dc4ffd75be9b5b7d2e9" partNumber="006-B4574-00"/>
+    <annotations>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="MilitaryFormatTitle"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
+        <annotationEntry annotation="initialized" class="Fonts" module="globals/Rez" symbol="MedFont"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ColorWhite"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ForegroundColorTitle"/>
+        <annotationEntry annotation="initialized" class="Fonts" module="globals/Rez" symbol="SmallFont"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ColorLightGray"/>
+        <annotationEntry annotation="initialized" class="Fonts" module="globals/Rez" symbol="LargeFont"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ColorBlue"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="BackgroundIcon"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="BackgroundColorTitle"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ColorRed"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ColorDarkGray"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="StepsIcon"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ColorBlack"/>
+        <annotationEntry annotation="initialized" class="Fonts" module="globals/Rez" symbol="IconFont"/>
+    </annotations>
+    <dataEntryOffsetMappings>
+        <dataEntry label="globals" offset="58" parentId="" symbolId="globals" type="module"/>
+        <dataEntry label="globals/testProjectView" offset="134" parentId="globals" symbolId="testProjectView" type="class"/>
+        <dataEntry label="globals/Background" offset="241" parentId="globals" symbolId="Background" type="class"/>
+        <dataEntry label="globals/Rez" offset="294" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/testProjectApp" offset="347" parentId="globals" symbolId="testProjectApp" type="class"/>
+        <dataEntry label="globals/Rez/Drawables" offset="427" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Fonts" offset="480" parentId="Rez" symbolId="Fonts" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="542" parentId="Rez" symbolId="Strings" type="module"/>
+    </dataEntryOffsetMappings>
+    <functions>
+        <functionEntry accessMode="public" endPc="268435471" name="&lt;init&gt;" parent="testProjectView" startPc="268435460">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435492" name="getApp" startPc="268435472">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435504" name="&lt;init&gt;" parent="Background" startPc="268435493">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435524" name="&lt;init&gt;" parent="Rez" startPc="268435505">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435536" name="&lt;init&gt;" parent="testProjectApp" startPc="268435525">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="onExitSleep" parent="testProjectView">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="onShow" parent="testProjectView">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435539" name="onLayout" parent="testProjectView" startPc="268435537">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="onEnterSleep" parent="testProjectView">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435598" name="initialize" parent="testProjectView" startPc="268435540">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="onHide" parent="testProjectView">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437761" name="onUpdate" parent="testProjectView" startPc="268435599">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437799" name="initialize" parent="Background" startPc="268437762">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437822" name="draw" parent="Background" startPc="268437800">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Fonts">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437825" name="onStart" parent="testProjectApp" startPc="268437823">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437839" name="onSettingsChanged" parent="testProjectApp" startPc="268437826">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437867" name="getInitialView" parent="testProjectApp" startPc="268437840">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437882" name="initialize" parent="testProjectApp" startPc="268437868">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437885" name="onStop" parent="testProjectApp" startPc="268437883">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+    </functions>
+</debugInfo>
